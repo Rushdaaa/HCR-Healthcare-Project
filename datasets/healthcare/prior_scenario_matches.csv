@@ -1,0 +1,13 @@
+﻿id,similarity,scenario_text
+1674,1.0,The system shall improve accessibility of online clinical information and results.
+1702,1.0,"The system shall have the capability to capture and store risk, social and medical factors; including, but not limited to the following: Tobacco use and history including number of years and packs per day (PPD), Alcohol use history, Drug use history, Occupational environment, Marital status, Occupation, Religious preference, Ethnicity, Healthcare surrogate with alert, Guardian/legal representative with alert."
+1700,1.0,The system shall support audit capability.
+1742,1.0,The system shall timeout after a period of inactivity.
+1690,1.0,The system shall be easy to use by improving the user interface to reflect industry standards and principles of usability and user-centered design
+1691,1.0,The system shall use HL-7 communications protocol for transferring messages among packages
+1688,1.0,"1688,The system shall integrate all components of the patient record to provide comprehensive and intelligent clinical information access and reporting."
+1678,1.0,The system shall provide an option to so a user can quickly set up orders for frequently placed orders.
+1708,1.0,The system shall provide OB/GYN progress note templates based on the IHS progress note templates.
+58,1.0,The system shall ensure secure electronic messaging with patients.
+61,1.0,"The system shall have the ability to provide a view of orders by like or comparable type, e.g., all radiology or all lab orders."
+1786,1.0,The system will abort when the user tries to login if tabs are not assigned to the user in their NEW PERSON file or if the RESTRICT PATIENT SELECTION prompt does not contain a Yes or No.

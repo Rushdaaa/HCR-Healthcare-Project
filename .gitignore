@@ -9,7 +9,6 @@ venv/
 env/
 
 # Secrets / local configuration
-code/config.py
 code/utilities/.env
 
 # IDE

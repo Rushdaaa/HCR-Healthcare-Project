@@ -1,0 +1,7 @@
+﻿id,content,AC,US,FA,EX,TR,WB,IN,source
+523,"The system shall provide the ability to identify the full content of a modified note, both the original content and the content resulting after any changes, corrections, clarifications, addenda, etc. to a finalized note including date/time/author identity..",0,0,0,0,1,0,0,CCHIT
+553,"The system shall provide the ability to retain data until otherwise purged, deleted, archived or otherwise deliberately removed.",0,0,0,0,0,0,0,CCHIT
+770,The system shall preserve incomplete note version at user log-out events or at elapsed time intervals configurable by the system administrator .,0,0,0,0,0,0,0,CCHIT
+866,The system shall provide the ability to capture the source of the allergy information.,0,0,0,0,1,0,0,CCHIT
+884,The system shall provide the ability to check immunization orders against documented patient allergies (medication and non-medication) and inform the user during prescribing/ordering.,0,0,0,0,0,1,0,CCHIT
+1027,The system shall provide the ability to send a query to verify prescription drug insurance eligibility and apply response to formulary and benefit files to determine coverage,0,0,0,0,0,0,0,CCHIT

@@ -1,0 +1,554 @@
+﻿id,content,AC,US,FA,EX,TR,WB,IN,source
+1790,The system shall provide screen reader support for all text content.,1,0,0,0,0,0,0,synthetic_HCR
+1791,New users shall be able to complete core workflows without prior training.,0,1,0,0,0,0,0,synthetic_HCR
+1792,All automated decisions shall provide clear explanations to affected users.,0,0,0,1,0,0,0,synthetic_HCR
+1793,Users with visual impairments shall access all features through keyboard navigation.,1,1,0,0,0,0,0,synthetic_HCR
+1794,The application shall display content warnings before potentially distressing material.,0,0,0,0,0,1,0,synthetic_HCR
+1795,All user interfaces shall support right-to-left languages and cultural text patterns.,0,1,0,0,0,0,1,synthetic_HCR
+1796,AI recommendations shall include confidence scores and reasoning explanations.,0,0,0,1,1,0,0,synthetic_HCR
+1797,The system shall audit all AI models monthly for fairness across demographic groups.,0,0,1,0,1,0,0,synthetic_HCR
+1798,Interactive elements shall provide haptic feedback for users with hearing impairments.,1,1,0,0,0,0,0,synthetic_HCR
+1799,Users shall receive mental health break reminders during extended usage sessions.,0,1,0,0,0,1,0,synthetic_HCR
+1800,The platform shall accommodate diverse family structures in profile forms.,0,1,0,0,0,0,1,synthetic_HCR
+1801,All data collection practices shall be explained through visual flowcharts.,0,1,0,1,1,0,0,synthetic_HCR
+1802,Voice commands shall be available for all primary navigation functions.,1,1,0,0,0,0,0,synthetic_HCR
+1803,Stress indicators shall trigger automatic interface simplification modes.,0,1,0,0,0,1,0,synthetic_HCR
+1804,Cultural date formats shall be automatically detected and applied.,0,1,0,0,0,0,1,synthetic_HCR
+1805,Machine learning decisions shall be explainable in user's native language.,0,1,0,1,0,0,1,synthetic_HCR
+1806,The system shall track and report bias metrics across all user interactions.,0,0,1,1,1,0,0,synthetic_HCR
+1807,Alternative text descriptions shall be generated for all dynamic visual content.,1,0,0,0,0,0,0,synthetic_HCR
+1808,Users shall control notification timing to prevent sleep disruption.,0,1,0,0,0,1,0,synthetic_HCR
+1809,Religious and cultural holidays shall be recognized in scheduling features.,0,1,0,0,0,0,1,synthetic_HCR
+1810,AI explanations shall adapt complexity level based on user technical expertise.,0,1,0,1,0,0,0,synthetic_HCR
+1811,Algorithmic content filtering shall prevent reinforcement of harmful stereotypes.,0,0,1,0,0,0,1,synthetic_HCR
+1812,Screen magnification shall integrate seamlessly with all interface elements.,1,1,0,0,0,0,0,synthetic_HCR
+1813,Crisis support resources shall be easily accessible during high-stress interactions.,0,1,0,0,0,1,0,synthetic_HCR
+1814,Number formatting shall respect cultural conventions for different locales.,0,1,0,0,0,0,1,synthetic_HCR
+1815,Users shall verify and correct any automated transcription of their speech.,0,1,0,0,1,0,0,synthetic_HCR
+1816,The system shall detect and prevent discriminatory language in user communications.,0,0,1,0,0,0,0,synthetic_HCR
+1817,Color contrast shall automatically adjust based on ambient lighting conditions.,1,1,0,0,0,0,0,synthetic_HCR
+1818,Meditation and mindfulness features shall be integrated into high-pressure workflows.,0,1,0,0,0,1,0,synthetic_HCR
+1819,Currency displays shall accommodate multiple economic systems and local practices.,0,1,0,0,0,0,1,synthetic_HCR
+1820,Every AI-generated summary shall cite its primary data sources.,0,0,0,1,1,0,0,synthetic_HCR
+1821,Facial recognition shall be equally accurate across all ethnic backgrounds.,0,0,1,0,0,0,0,synthetic_HCR
+1822,Braille output shall be supported for all textual information.,1,0,0,0,0,0,0,synthetic_HCR
+1823,Work-life balance features shall remind users to disconnect after hours.,0,1,0,0,0,1,0,synthetic_HCR
+1824,Gender-neutral language options shall be available throughout the interface.,0,1,0,0,0,0,1,synthetic_HCR
+1825,Complex processes shall provide step-by-step guidance with progress indicators.,0,1,0,1,0,0,0,synthetic_HCR
+1826,Recommendation algorithms shall actively promote diverse content sources.,0,0,1,0,0,0,1,synthetic_HCR
+1827,Motor accessibility features shall support single-handed operation modes.,1,1,0,0,0,0,0,synthetic_HCR
+1828,Cognitive load warnings shall appear before information-dense sections.,0,1,0,0,0,1,0,synthetic_HCR
+1829,Time zone displays shall include cultural and religious calendar systems.,0,1,0,0,0,0,1,synthetic_HCR
+1830,All automated decisions shall maintain detailed audit logs for review.,0,0,0,0,1,0,0,synthetic_HCR
+1831,Age-verification systems shall not discriminate based on appearance or identity.,0,0,1,0,0,0,0,synthetic_HCR
+1832,Sign language interpretation shall be available for video communications.,1,0,0,0,0,0,1,synthetic_HCR
+1833,Digital wellness dashboards shall track and promote healthy usage patterns.,0,1,0,0,0,1,0,synthetic_HCR
+1834,Inclusive pronoun options shall be supported in all communication features.,0,1,0,0,0,0,1,synthetic_HCR
+1835,Error messages shall provide culturally appropriate tone and language.,0,1,0,1,0,0,1,synthetic_HCR
+1836,Predictive text shall avoid reinforcing gender or cultural stereotypes.,0,1,1,0,0,0,1,synthetic_HCR
+1837,Seizure-safe animations shall be enforced across all visual transitions.,1,0,0,0,0,1,0,synthetic_HCR
+1838,Emergency contact systems shall support multiple communication preferences per user.,0,1,0,0,0,1,1,synthetic_HCR
+1839,Algorithmic music recommendations shall prevent mood manipulation during vulnerable states.,0,0,0,0,0,1,0,synthetic_HCR
+1840,Text-to-speech voices shall represent diverse accents and speaking patterns.,1,1,0,0,0,0,1,synthetic_HCR
+1841,Privacy dashboards shall visualize data usage with intuitive infographics.,0,1,0,1,1,0,0,synthetic_HCR
+1842,Content moderation shall preserve cultural context while removing harmful material.,0,0,1,0,0,0,1,synthetic_HCR
+1843,Eye-tracking navigation shall accommodate users with limited mobility.,1,1,0,0,0,0,0,synthetic_HCR
+1844,Addiction recovery features shall monitor and limit compulsive usage behaviors.,0,1,0,0,0,1,0,synthetic_HCR
+1845,Language translation shall maintain cultural idioms and contextual meanings.,0,1,0,0,0,0,1,synthetic_HCR
+1846,Biometric authentication shall work equally across all skin tones and textures.,0,0,1,0,0,0,0,synthetic_HCR
+1847,Parental controls shall respect diverse family values and cultural practices.,0,1,0,0,0,0,1,synthetic_HCR
+1848,Memory assistance features shall help users with cognitive impairments navigate tasks.,1,1,0,0,0,1,0,synthetic_HCR
+1849,Ritual and ceremony scheduling shall accommodate diverse spiritual practices.,0,1,0,0,0,0,1,synthetic_HCR
+1850,Tremor compensation shall stabilize input for users with motor conditions.,1,1,0,0,0,0,0,synthetic_HCR
+1851,Grief support resources shall be contextually offered during difficult life events.,0,1,0,0,0,1,0,synthetic_HCR
+1852,Name pronunciation guides shall respect linguistic diversity in user profiles.,0,1,0,0,0,0,1,synthetic_HCR
+1853,Automated testing shall verify accessibility compliance across development cycles.,1,0,0,0,1,0,0,synthetic_HCR
+1854,Gesture recognition shall adapt to cultural variations in hand movements.,0,1,0,0,0,0,1,synthetic_HCR
+1855,Substance abuse monitoring shall provide discrete intervention recommendations.,0,1,0,0,0,1,0,synthetic_HCR
+1856,Indigenous knowledge systems shall be represented in educational content frameworks.,0,0,0,0,0,0,1,synthetic_HCR
+1857,Performance metrics shall be explainable to non-technical stakeholders.,0,1,0,1,1,0,0,synthetic_HCR
+1858,Dyslexia support shall provide customizable reading aids and font options.,1,1,0,0,0,0,0,synthetic_HCR
+1859,Social anxiety features shall offer low-pressure interaction modes.,0,1,0,0,0,1,0,synthetic_HCR
+1860,Machine learning model cards shall document training data demographics.,0,0,1,1,1,0,0,synthetic_HCR
+1861,Elder care coordination shall integrate with traditional family support structures.,0,1,0,0,0,1,1,synthetic_HCR
+1862,Photosensitive epilepsy protection shall analyze all multimedia content automatically.,1,0,0,0,0,1,0,synthetic_HCR
+1863,Financial literacy education shall adapt to diverse economic backgrounds.,0,1,0,0,0,0,1,synthetic_HCR
+1864,Speech therapy integration shall support multiple language learning paths.,1,1,0,0,0,1,1,synthetic_HCR
+1865,Caregiver dashboards shall provide respite planning and burnout prevention tools.,0,1,0,0,0,1,0,synthetic_HCR
+1866,API documentation shall include accessibility implementation examples.,1,1,0,0,0,0,0,synthetic_HCR
+1867,Mental health crisis detection shall respect user autonomy while ensuring safety.,0,1,0,0,1,1,0,synthetic_HCR
+1868,Seasonal affective disorder tracking shall adjust interface lighting therapeutically.,1,1,0,0,0,1,0,synthetic_HCR
+1869,Autism spectrum support shall provide sensory customization across all interactions.,1,1,0,0,0,1,0,synthetic_HCR
+1870,Algorithmic content curation shall promote cross-cultural understanding.,0,0,1,0,0,0,1,synthetic_HCR
+1871,Workplace accommodation requests shall be processed with confidentiality guarantees.,1,0,1,0,1,0,0,synthetic_HCR
+1872,Indigenous language preservation shall be supported through voice recognition training.,0,1,0,0,0,0,1,synthetic_HCR
+1873,Chronic pain management shall integrate activity pacing recommendations.,0,1,0,0,0,1,0,synthetic_HCR
+1874,Religious dietary restrictions shall be automatically detected in meal planning.,0,1,0,0,0,0,1,synthetic_HCR
+1875,Neurodiversity hiring platforms shall eliminate traditional interview bias.,0,1,1,0,0,0,0,synthetic_HCR
+1876,Traditional medicine integration shall respect indigenous healing practices.,0,1,0,0,0,1,1,synthetic_HCR
+1877,Digital estate planning shall accommodate diverse inheritance cultural practices.,0,1,0,0,0,0,1,synthetic_HCR
+1878,All automated decisions shall be logged with clear explanations.,0,0,0,1,1,0,0,synthetic_HCR
+1879,The product shall prevent biased recommendations based on gender or race.,0,0,1,0,0,0,0,synthetic_HCR
+1880,Users shall be able to customize text size and contrast for readability.,1,1,0,0,0,0,0,synthetic_HCR
+1881,The system shall alert users to potentially stressful actions with clear warnings.,0,0,0,0,0,1,0,synthetic_HCR
+1882,All forms and input fields shall support multiple languages and culturally neutral labels.,0,1,0,0,0,0,1,synthetic_HCR
+1883,The system shall explain AI-generated recommendations in plain language.,0,0,0,1,0,0,0,synthetic_HCR
+1884,Audit trails shall allow tracing of all user actions.,0,0,0,0,1,0,0,synthetic_HCR
+1885,Interactive tutorials shall be available for first-time users.,0,1,0,0,0,0,0,synthetic_HCR
+1886,The application shall ensure equal access to all features regardless of background.,0,0,1,0,0,0,0,synthetic_HCR
+1887,Notifications shall be designed to minimize cognitive load and user stress.,0,1,0,0,0,1,0,synthetic_HCR
+1888,The system shall provide keyboard navigation and alternative input methods.,1,1,0,0,0,0,0,synthetic_HCR
+1889,"UI elements shall use culturally inclusive colors, symbols, and language.",0,1,0,0,0,0,1,synthetic_HCR
+1890,Users shall be able to verify the source and integrity of critical data.,0,0,0,1,1,0,0,synthetic_HCR
+1891,The product shall allow users to adjust notification frequency to reduce stress.,0,1,0,0,0,1,0,synthetic_HCR
+1892,All recommendations shall be explainable and provide reasoning for transparency.,0,0,0,1,0,0,0,synthetic_HCR
+1893,"The system shall prevent AI from discriminating based on age, gender, or location.",0,0,1,0,0,0,0,synthetic_HCR
+1894,The interface shall provide clear labels and instructions for every control.,0,1,0,0,0,0,0,synthetic_HCR
+1895,Users shall be able to access help resources without leaving their current task.,0,1,0,0,0,0,0,synthetic_HCR
+1896,The system shall log all changes to user profiles for accountability.,0,0,0,0,1,0,0,synthetic_HCR
+1897,The application shall include onboarding guides that are easy to follow.,0,1,0,0,0,0,0,synthetic_HCR
+1898,The product shall ensure that all users can access features regardless of disabilities.,1,0,1,0,0,0,0,synthetic_HCR
+1899,The system shall minimize interruptions during critical user tasks to reduce stress.,0,1,0,0,0,1,0,synthetic_HCR
+1900,All AI-driven features shall provide users with clear explanations of their functionality.,0,0,0,1,0,0,0,synthetic_HCR
+1901,The system shall regularly audit AI algorithms to ensure fairness and prevent bias.,0,0,1,0,1,0,0,synthetic_HCR
+1902,The interface shall use simple language and avoid technical jargon.,0,1,0,0,0,0,0,synthetic_HCR
+1903,Users shall be able to easily find and use accessibility features.,1,1,0,0,0,0,0,synthetic_HCR
+1904,The system shall provide transparency on how user data is collected and used.,0,0,0,1,1,0,0,synthetic_HCR
+1905,The application shall include stress-reducing features such as dark mode and break reminders.,0,1,0,0,0,1,0,synthetic_HCR
+1906,All AI recommendations shall be based on diverse datasets to ensure inclusivity.,0,0,1,0,0,0,0,synthetic_HCR
+1907,The system shall provide clear feedback for user actions to enhance understanding.,0,1,0,0,0,0,0,synthetic_HCR
+1908,Users shall be able to customize their interface to suit their preferences.,0,1,0,0,0,0,0,synthetic_HCR
+1909,The system shall log all user activities for security and accountability purposes.,0,0,0,0,1,0,0,synthetic_HCR
+1910,The product shall include interactive guides to help users learn new features.,0,1,0,0,0,0,0,synthetic_HCR
+1911,The application shall ensure that all features are accessible to users with disabilities.,1,0,1,0,0,0,0,synthetic_HCR
+1912,The system shall minimize cognitive load by simplifying workflows and reducing unnecessary steps.,0,1,0,0,0,1,0,synthetic_HCR
+1913,All AI-driven decisions shall be transparent and provide users with clear explanations.,0,0,0,1,0,0,0,synthetic_HCR
+1914,The system shall prevent discrimination in AI algorithms based on sensitive attributes.,0,0,1,0,0,0,0,synthetic_HCR
+1915,The interface shall provide clear and concise instructions for all user actions.,0,1,0,0,0,0,0,synthetic_HCR
+1916,Users shall be able to access support resources without disrupting their workflow.,0,1,0,0,0,0,0,synthetic_HCR
+1917,The system shall maintain an audit trail of all user interactions for transparency.,0,0,0,0,1,0,0,synthetic_HCR
+1918,The system shall provide voice commands as an alternative to mouse and keyboard input.,1,1,0,0,0,0,0,synthetic_HCR
+1919,Users shall receive confirmation messages for all critical actions to prevent errors.,0,1,0,0,0,0,0,synthetic_HCR
+1920,The application shall support right-to-left text direction for international users.,0,1,0,0,0,0,1,synthetic_HCR
+1921,The system shall allow users to pause or undo automated processes.,0,1,0,0,0,0,0,synthetic_HCR
+1922,All error messages shall be written in plain language with suggested solutions.,0,1,0,1,0,0,0,synthetic_HCR
+1923,The product shall include cognitive accessibility features for users with learning disabilities.,1,1,0,0,0,0,0,synthetic_HCR
+1924,Users shall be able to export their personal data in a readable format.,0,0,0,1,1,0,0,synthetic_HCR
+1925,The system shall include meditation and mindfulness features to support user wellbeing.,0,1,0,0,0,1,0,synthetic_HCR
+1926,All religious and cultural symbols shall be used respectfully and with proper context.,0,1,0,0,0,0,1,synthetic_HCR
+1927,The interface shall support gesture-based navigation for motor accessibility.,1,1,0,0,0,0,0,synthetic_HCR
+1928,Users shall receive clear warnings before potentially addictive or time-consuming features.,0,1,0,0,0,1,0,synthetic_HCR
+1929,All algorithmic ranking systems shall prevent echo chambers and promote diverse viewpoints.,0,0,1,0,0,0,0,synthetic_HCR
+1930,The system shall provide simple explanations for complex privacy settings.,0,1,0,1,0,0,0,synthetic_HCR
+1931,Application usage tracking shall be transparent with opt-out capabilities.,0,0,0,1,1,0,0,synthetic_HCR
+1932,The interface shall support seasonal affective disorder considerations with lighting adjustments.,0,1,0,0,0,1,0,synthetic_HCR
+1933,All user-facing algorithms shall undergo regular bias testing across demographic groups.,0,0,1,0,0,0,0,synthetic_HCR
+1934,The system shall accommodate different cultural concepts of personal achievement and success.,0,1,0,0,0,0,1,synthetic_HCR
+1935,Users shall be able to control the emotional tone of system communications.,0,1,0,0,0,1,0,synthetic_HCR
+1936,All data collection practices shall be explained using visual diagrams and plain language.,0,1,0,1,1,0,0,synthetic_HCR
+1937,The application shall provide crisis support resources and emergency contact features.,0,1,0,0,0,1,0,synthetic_HCR
+1938,Interface elements shall avoid culturally inappropriate spatial arrangements and orientations.,0,1,0,0,0,0,1,synthetic_HCR
+1939,The system shall allow users to verify and correct automated transcriptions and translations.,0,1,0,0,1,0,0,synthetic_HCR
+1940,All notification systems shall respect cultural concepts of urgency and priority.,0,1,0,0,0,0,1,synthetic_HCR
+1941,Users shall be able to request explanations for any automated decision affecting them.,0,0,0,1,0,0,0,synthetic_HCR
+1942,The application shall monitor and report on accessibility compliance metrics.,1,0,0,0,1,0,0,synthetic_HCR
+1943,System recommendations shall include uncertainty indicators and confidence levels.,0,0,0,1,1,0,0,synthetic_HCR
+1944,The interface shall support neurodiversity with customizable sensory input controls.,1,1,0,0,0,1,0,synthetic_HCR
+1945,All user testing shall include participants from marginalized and underrepresented communities.,0,0,1,0,0,0,0,synthetic_HCR
+1946,The system shall provide break reminders based on individual work patterns and stress indicators.,0,1,0,0,0,1,0,synthetic_HCR
+1947,Application design shall consider the digital divide and varying levels of technological literacy.,0,1,0,0,0,0,1,synthetic_HCR
+1948,Users shall be able to access and understand all terms of service in simplified language.,0,1,0,1,1,0,0,synthetic_HCR
+1949,The system shall provide multiple authentication methods accommodating different abilities and preferences.,1,1,0,0,0,0,0,synthetic_HCR
+1950,Interface messaging shall maintain dignity and respect when addressing user capabilities.,1,0,0,0,0,1,0,synthetic_HCR
+1951,User interface language shall avoid medical or pathological terminology when describing accessibility needs.,1,1,0,0,0,1,0,synthetic_HCR
+1952,Interface layouts shall respect cultural concepts of visual hierarchy and information flow.,0,1,0,0,0,0,1,synthetic_HCR
+1953,System responsiveness shall adapt to cultural expectations of interaction timing.,0,1,0,0,0,0,1,synthetic_HCR
+1954,Data presentation shall respect varying cultural attitudes toward personal information sharing.,0,1,0,0,1,0,1,synthetic_HCR
+1955,Interface elements shall reflect diverse cultural perspectives in visual design.,0,1,0,0,0,0,1,synthetic_HCR
+1956,System transparency shall prioritize user understanding over technical complexity.,0,1,0,1,1,0,0,synthetic_HCR
+1957,System architecture shall accommodate accessibility requirements from initial implementation.,1,1,0,0,0,0,0,synthetic_HCR
+1958,User autonomy shall be preserved even when providing helpful assistance.,0,1,0,0,0,1,0,synthetic_HCR
+1959,Design aesthetics shall celebrate diversity rather than enforcing uniformity.,0,1,0,0,0,0,1,synthetic_HCR
+1960,Cognitive accessibility shall inform information architecture decisions.,1,1,0,0,0,0,0,synthetic_HCR
+1961,User dignity shall be maintained throughout error handling and recovery processes.,0,1,0,0,0,1,0,synthetic_HCR
+1962,System language shall adapt to cultural communication styles and formality levels.,0,1,0,0,0,0,1,synthetic_HCR
+1963,Emotional safety shall be considered in all user interaction patterns.,0,1,0,0,0,1,0,synthetic_HCR
+1964,Content creation tools shall support inclusive language without enforcing specific terminology.,0,1,0,0,0,0,1,synthetic_HCR
+1965,System performance metrics shall account for accessibility impact on different user groups.,1,0,1,0,0,0,0,synthetic_HCR
+1966,Automated assistance shall preserve user agency and decision-making autonomy.,0,1,0,0,0,1,0,synthetic_HCR
+1967,Design patterns shall avoid reinforcing unconscious bias in user interactions.,0,1,1,0,0,0,1,synthetic_HCR
+1968,Mental health considerations shall influence interaction timing and flow design.,0,1,0,0,0,1,0,synthetic_HCR
+1969,Cross-cultural interfaces shall demonstrate respectful adaptation to diverse user contexts.,0,1,0,0,0,0,1,synthetic_HCR
+1970,Accessibility features shall inspire creative interaction patterns rather than limiting functionality.,1,1,0,0,0,0,0,synthetic_HCR
+1971,Consent interfaces shall respect varying cultural concepts of individual versus collective decision-making.,0,1,0,0,1,0,1,synthetic_HCR
+1972,Collaboration tools shall accommodate neurodiversity in workplace communication patterns.,1,1,0,0,0,1,0,synthetic_HCR
+1973,Interface accessibility shall accommodate varying levels of technological literacy and resources.,0,1,0,0,0,0,1,synthetic_HCR
+1974,Content presentation shall incorporate trauma-informed design principles.,0,1,0,0,0,1,0,synthetic_HCR
+1975,User persona systems shall reflect intersectionality in identity representation.,0,1,1,0,0,0,1,synthetic_HCR
+1976,Algorithmic frameworks shall embed social justice values in decision-making logic.,0,0,1,0,0,0,1,synthetic_HCR
+1977,Community features shall encourage and support accessibility advocacy among users.,1,1,0,0,0,0,0,synthetic_HCR
+1978,Digital transformation features shall respect and preserve cultural practices.,0,1,0,0,0,0,1,synthetic_HCR
+1979,Educational interfaces shall prioritize user empowerment over feature complexity.,0,1,0,0,0,1,0,synthetic_HCR
+1980,Disability pride and identity shall be affirmed rather than minimized in design language.,1,1,1,0,0,1,0,synthetic_HCR
+1981,Intergenerational usability shall bridge digital divides across age groups.,0,1,1,0,0,0,1,synthetic_HCR
+1982,Spiritual and religious diversity shall inform scheduling and notification design principles.,0,1,0,0,0,0,1,synthetic_HCR
+1983,Gender expression freedom shall be supported through non-binary design choices.,0,1,0,0,0,1,1,synthetic_HCR
+1984,Feature interfaces shall balance expert recommendations with community-driven insights.,0,1,1,0,0,0,1,synthetic_HCR
+1985,Development tools shall integrate accessibility mentorship and guidance features.,1,1,0,0,0,0,0,synthetic_HCR
+1986,Translation systems shall encompass cultural values and worldview differences.,0,1,0,0,0,0,1,synthetic_HCR
+1987,Interface design shall promote user resilience and self-efficacy.,0,1,0,0,0,1,0,synthetic_HCR
+1988,Accessibility implementations shall exceed legal requirements to embrace disability justice principles.,1,1,1,0,0,0,0,synthetic_HCR
+1989,Technology features shall prioritize marginalized community needs through liberation design.,0,1,1,0,0,0,1,synthetic_HCR
+1990,Persuasive design shall preserve cognitive sovereignty and user autonomy.,0,1,0,0,0,1,0,synthetic_HCR
+1991,Data governance systems shall honor cultural protocols in information sharing.,0,0,0,0,1,0,1,synthetic_HCR
+1992,System approach shall replace deficit-based models with healing-centered design.,0,1,0,0,0,1,1,synthetic_HCR
+1993,User research interfaces shall accommodate indigenous methodologies in appropriate contexts.,0,1,0,0,0,0,1,synthetic_HCR
+1994,System interfaces shall highlight and celebrate innovative accessibility solutions.,1,1,0,0,0,0,0,synthetic_HCR
+1995,User sovereignty shall be maintained over personal data and digital identity.,0,1,0,0,1,0,0,synthetic_HCR
+1996,Community care principles shall influence collaborative feature design approaches.,0,1,0,0,0,1,1,synthetic_HCR
+1997,Conflict resolution interfaces shall incorporate restorative rather than punitive interaction patterns.,0,1,1,0,0,1,0,synthetic_HCR
+1998,Touch interface feedback shall accommodate varying sensory processing sensitivities.,1,1,0,0,0,1,0,synthetic_HCR
+1999,Visual metaphors shall avoid reinforcing cultural stereotypes or assumptions.,0,1,1,0,0,0,1,synthetic_HCR
+2000,System navigation shall respect left-handed and ambidextrous interaction preferences.,1,1,0,0,0,0,0,synthetic_HCR
+2001,Content pacing shall consider attention span variations across neurotypes.,1,1,0,0,0,1,0,synthetic_HCR
+2002,Interface darkness modes shall support circadian rhythm health considerations.,0,1,0,0,0,1,0,synthetic_HCR
+2003,Avatar and profile customization shall embrace unconventional gender expressions.,0,1,0,0,0,1,1,synthetic_HCR
+2004,System feedback shall avoid judgment-laden language about user capabilities.,1,1,0,0,0,1,0,synthetic_HCR
+2005,Data visualization shall accommodate colorblind-friendly design principles.,1,1,0,0,0,0,0,synthetic_HCR
+2006,Interface timing shall respect cultural concepts of urgency and patience.,0,1,0,0,0,0,1,synthetic_HCR
+2007,Error recovery shall maintain user confidence rather than emphasizing failure.,0,1,0,0,0,1,0,synthetic_HCR
+2008,Menu structures shall reflect diverse mental models of information organization.,0,1,0,0,0,0,1,synthetic_HCR
+2009,System sounds shall consider auditory sensitivities and processing differences.,1,1,0,0,0,1,0,synthetic_HCR
+2010,Input validation shall provide constructive guidance without condescension.,0,1,0,0,0,1,0,synthetic_HCR
+2011,Interface animations shall respect motion sensitivity and vestibular considerations.,1,1,0,0,0,1,0,synthetic_HCR
+2012,Content warnings shall be culturally aware and trauma-informed.,0,1,0,0,0,1,1,synthetic_HCR
+2013,System personalization shall avoid assumptions about family structures.,0,1,0,0,0,0,1,synthetic_HCR
+2014,Interface contrast shall adapt to environmental lighting and user preferences.,1,1,0,0,0,0,0,synthetic_HCR
+2015,Notification styles shall respect cultural concepts of public versus private information.,0,1,0,0,1,0,1,synthetic_HCR
+2016,System onboarding shall accommodate diverse learning preferences and speeds.,1,1,0,0,0,0,0,synthetic_HCR
+2017,Visual hierarchy shall consider cross-cultural reading patterns and eye movement.,0,1,0,0,0,0,1,synthetic_HCR
+2018,Help documentation shall use culturally neutral examples and scenarios.,0,1,0,0,0,0,1,synthetic_HCR
+2019,Interface spacing shall accommodate fine motor control variations.,1,1,0,0,0,0,0,synthetic_HCR
+2020,System language shall avoid ableist metaphors and expressions.,1,1,1,0,0,1,0,synthetic_HCR
+2021,Content organization shall reflect diverse conceptual frameworks.,0,1,0,0,0,0,1,synthetic_HCR
+2022,Interface gestures shall accommodate cultural taboos and religious considerations.,0,1,0,0,0,0,1,synthetic_HCR
+2023,System memory shall preserve user dignity in forgotten password scenarios.,0,1,0,0,0,1,0,synthetic_HCR
+2024,Visual design shall celebrate neurodiversity rather than hiding differences.,1,1,1,0,0,1,0,synthetic_HCR
+2025,Interface flows shall accommodate non-linear thinking patterns.,1,1,0,0,0,0,0,synthetic_HCR
+2026,System terminology shall respect indigenous knowledge frameworks.,0,1,0,0,0,0,1,synthetic_HCR
+2027,Input methods shall accommodate tremor and coordination variations.,1,1,0,0,0,0,0,synthetic_HCR
+2028,Interface layouts shall avoid gendered color associations and assumptions.,0,1,1,0,0,0,1,synthetic_HCR
+2029,System responses shall consider emotional regulation needs.,0,1,0,0,0,1,0,synthetic_HCR
+2030,Content presentation shall honor sacred text and symbol considerations.,0,1,0,0,0,0,1,synthetic_HCR
+2031,Interface design shall accommodate single-parent and chosen family structures.,0,1,0,0,0,0,1,synthetic_HCR
+2032,System flexibility shall embrace unconventional workflow preferences.,0,1,0,0,0,0,0,synthetic_HCR
+2033,Visual elements shall avoid reinforcing age-based stereotypes.,0,1,1,0,0,0,1,synthetic_HCR
+2034,Interface feedback shall support executive function differences.,1,1,0,0,0,1,0,synthetic_HCR
+2035,System design shall consider digital sabbath and religious observance patterns.,0,1,0,0,0,1,1,synthetic_HCR
+2036,Content filtering shall preserve cultural context and nuance.,0,1,1,0,0,0,1,synthetic_HCR
+2037,Interface positioning shall accommodate wheelchair and mobility device usage.,1,1,0,0,0,0,0,synthetic_HCR
+2038,System messaging shall avoid assumptions about literacy levels.,0,1,0,0,0,0,1,synthetic_HCR
+2039,Visual design shall accommodate light sensitivity and migraine considerations.,1,1,0,0,0,1,0,synthetic_HCR
+2040,Interface interactions shall respect personal space concepts across cultures.,0,1,0,0,0,0,1,synthetic_HCR
+2041,System architecture shall embed anti-oppression principles in core design.,0,0,1,0,0,0,1,synthetic_HCR
+2042,Content organization shall accommodate dyslexic information processing patterns.,1,1,0,0,0,0,0,synthetic_HCR
+2043,Interface timing shall consider medication effects on cognitive processing.,1,1,0,0,0,1,0,synthetic_HCR
+2044,System personalization shall embrace fluid and changing identity expressions.,0,1,0,0,0,1,1,synthetic_HCR
+2045,Visual feedback shall accommodate prosopagnosia and face recognition differences.,1,1,0,0,0,0,0,synthetic_HCR
+2046,Interface design shall consider seasonal depression and mood fluctuations.,0,1,0,0,0,1,0,synthetic_HCR
+2047,System navigation shall accommodate memory processing differences.,1,1,0,0,0,1,0,synthetic_HCR
+2048,Content presentation shall respect indigenous storytelling traditions.,0,1,0,0,0,0,1,synthetic_HCR
+2049,Interface elements shall avoid assumptions about dominant hand preferences.,1,1,0,0,0,0,0,synthetic_HCR
+2050,System responses shall consider rejection sensitive dysphoria and emotional intensity.,0,1,0,0,0,1,0,synthetic_HCR
+2051,Visual design shall accommodate varying focal lengths and vision differences.,1,1,0,0,0,0,0,synthetic_HCR
+2052,Interface flows shall respect cultural concepts of time and scheduling.,0,1,0,0,0,0,1,synthetic_HCR
+2053,System language shall avoid heteronormative assumptions and defaults.,0,1,1,0,0,0,1,synthetic_HCR
+2054,Content warnings shall accommodate trauma responses and trigger variations.,0,1,0,0,0,1,0,synthetic_HCR
+2055,Interface design shall consider chronic fatigue and energy management needs.,0,1,0,0,0,1,0,synthetic_HCR
+2056,System flexibility shall accommodate ritual and ceremonial technology restrictions.,0,1,0,0,0,0,1,synthetic_HCR
+2057,Visual hierarchy shall respect cultural concepts of authority and respect.,0,1,0,0,0,0,1,synthetic_HCR
+2058,Interface interactions shall accommodate social anxiety and introversion needs.,0,1,0,0,0,1,0,synthetic_HCR
+2059,System design shall consider digital minimalism and overwhelm prevention.,0,1,0,0,0,1,0,synthetic_HCR
+2060,Content organization shall respect diverse mathematical and logical frameworks.,0,1,0,0,0,0,1,synthetic_HCR
+2061,Interface feedback shall accommodate hypersensitivity and sensory overload.,1,1,0,0,0,1,0,synthetic_HCR
+2062,System personalization shall embrace non-binary and fluid relationship structures.,0,1,0,0,0,0,1,synthetic_HCR
+2063,Visual design shall accommodate synaesthesia and cross-sensory processing.,1,1,0,0,0,0,0,synthetic_HCR
+2064,Interface timing shall consider ADHD attention patterns and hyperfocus cycles.,1,1,0,0,0,1,0,synthetic_HCR
+2065,System responses shall avoid reinforcing internalized oppression.,0,1,1,0,0,1,1,synthetic_HCR
+2066,Content presentation shall honor oral tradition and spoken knowledge systems.,0,1,0,0,0,0,1,synthetic_HCR
+2067,Interface design shall accommodate varying comfort levels with technology.,0,1,0,0,0,1,1,synthetic_HCR
+2068,System architecture shall consider intergenerational knowledge transfer patterns.,0,1,0,0,0,0,1,synthetic_HCR
+2069,Visual elements shall accommodate cultural concepts of beauty and aesthetics.,0,1,0,0,0,0,1,synthetic_HCR
+2070,Interface interactions shall respect personal boundaries and consent concepts.,0,1,0,0,1,1,0,synthetic_HCR
+2071,System design shall consider economic trauma and financial anxiety responses.,0,1,0,0,0,1,1,synthetic_HCR
+2072,Content organization shall embrace holistic and interconnected thinking patterns.,0,1,0,0,0,0,1,synthetic_HCR
+2073,Learning interfaces shall accommodate diverse knowledge acquisition patterns.,0,1,0,0,0,0,0,synthetic_HCR
+2074,System audio feedback shall respect varying auditory processing preferences.,1,1,0,0,0,1,0,synthetic_HCR
+2075,Information presentation shall prioritize clarity over technical complexity.,0,1,0,1,0,0,0,synthetic_HCR
+2076,Interface accessibility shall embrace personalized accommodation needs.,1,1,0,0,0,0,0,synthetic_HCR
+2077,Notification design shall reduce cognitive burden for all users.,0,1,0,0,0,1,0,synthetic_HCR
+2078,User input assistance shall respect individual communication patterns.,0,1,0,0,0,0,0,synthetic_HCR
+2079,Content curation shall celebrate diverse perspectives and voices.,0,0,1,0,0,0,1,synthetic_HCR
+2080,Interface modality shall accommodate varying sensory preferences.,1,1,0,0,0,0,0,synthetic_HCR
+2081,Contextual guidance shall support learning without overwhelming.,0,1,0,0,0,1,0,synthetic_HCR
+2082,Error communication shall maintain user dignity and confidence.,0,1,0,0,0,1,0,synthetic_HCR
+2083,Task management shall respect individual rhythm and pacing needs.,0,1,0,0,0,1,0,synthetic_HCR
+2084,System decision tracking shall prioritize transparency over complexity.,0,0,0,1,1,0,0,synthetic_HCR
+2085,Content filtering shall protect sensory-sensitive users from overload.,1,1,0,0,0,1,0,synthetic_HCR
+2086,User feedback systems shall encourage participation without pressure.,0,1,0,0,0,1,0,synthetic_HCR
+2087,Interface prioritization shall avoid overwhelming users with choices.,0,1,0,0,0,1,0,synthetic_HCR
+2088,Educational content shall accommodate diverse learning modalities.,1,1,0,0,0,0,0,synthetic_HCR
+2089,Recommendation review shall support informed user decision-making.,0,1,0,0,0,0,0,synthetic_HCR
+2090,Color adaptation shall embrace visual processing differences.,1,1,0,0,0,0,0,synthetic_HCR
+2091,Notification rationale shall reduce confusion and cognitive load.,0,1,0,1,0,1,0,synthetic_HCR
+2092,All AI-driven content filters shall provide a transparent explanation for blocked content.,0,0,0,1,1,0,0,synthetic_HCR
+2093,The system shall allow users to customize default accessibility settings upon first login.,1,1,0,0,0,0,0,synthetic_HCR
+2094,Users shall be informed about potential data usage for all personalized recommendations.,0,1,0,1,1,0,0,synthetic_HCR
+2095,The product shall support voice guidance for visually impaired users throughout the workflow.,1,1,0,0,0,0,0,synthetic_HCR
+2096,Users shall receive reminders to take breaks during prolonged usage periods.,0,1,0,0,0,1,0,synthetic_HCR
+2097,All documentation shall be provided in multiple languages with consistent terminology.,0,1,0,0,0,0,1,synthetic_HCR
+2098,The system shall prevent unauthorized modifications to high-risk configurations.,0,0,0,0,1,1,0,synthetic_HCR
+2099,Users shall be able to switch between simplified and detailed dashboards.,0,1,0,0,0,0,0,synthetic_HCR
+2100,All AI alerts shall include confidence scores and reasoning for transparency.,0,0,0,1,1,0,0,synthetic_HCR
+2101,The interface shall provide haptic feedback to confirm critical user actions.,1,1,0,0,0,0,0,synthetic_HCR
+2102,Users shall be able to bookmark system-generated suggestions for later review.,0,1,0,0,0,0,0,synthetic_HCR
+2103,The product shall ensure data privacy when integrating third-party content.,0,0,0,0,1,0,0,synthetic_HCR
+2104,The system shall provide adaptive learning paths based on user interaction patterns.,0,1,0,0,0,0,0,synthetic_HCR
+2105,Users shall be able to customize notification tones and visual indicators.,1,1,0,0,0,0,0,synthetic_HCR
+2106,The system shall log all modifications to critical templates with timestamps.,0,0,0,0,1,0,0,synthetic_HCR
+2107,All content recommendations shall prioritize culturally inclusive sources.,0,0,1,0,0,0,1,synthetic_HCR
+2108,The interface shall display progress indicators for all multi-step workflows.,0,1,0,1,0,0,0,synthetic_HCR
+2109,Users shall receive summaries of daily system activity in plain language.,0,1,0,1,1,0,0,synthetic_HCR
+2110,The system shall provide alternative navigation methods for users with motor impairments.,1,1,0,0,0,0,0,synthetic_HCR
+2111,All automated suggestions shall include justification links for user review.,0,1,0,1,1,0,0,synthetic_HCR
+2112,The application shall automatically adjust interface spacing for readability.,1,1,0,0,0,0,0,synthetic_HCR
+2113,Users shall be able to annotate AI recommendations with personal notes.,0,1,0,0,0,0,0,synthetic_HCR
+2114,The system shall prevent content from reinforcing stereotypes or harmful bias.,0,0,1,0,0,0,1,synthetic_HCR
+2115,All notification messages shall be reversible or dismissible by the user.,0,1,0,0,0,1,0,synthetic_HCR
+2116,Users shall be able to rate the clarity of system instructions for feedback purposes.,0,1,0,0,0,0,0,synthetic_HCR
+2117,The interface shall provide quick-access buttons for frequently used functions.,0,1,0,0,0,0,0,synthetic_HCR
+2118,The system shall alert users to outdated or stale content automatically.,0,1,0,1,1,0,0,synthetic_HCR
+2119,Users shall have the option to enable simplified mode for complex workflows.,0,1,0,0,0,1,0,synthetic_HCR
+2120,The product shall provide detailed logs for all AI-driven content moderation decisions.,0,0,0,0,1,0,0,synthetic_HCR
+2121,The interface shall allow resizing of interactive panels to suit user preference.,1,1,0,0,0,0,0,synthetic_HCR
+2122,Users shall be able to schedule AI-generated task recommendations based on priority.,0,1,0,0,0,0,0,synthetic_HCR
+2123,The system shall verify accessibility compliance for all newly added modules.,1,0,0,0,1,0,0,synthetic_HCR
+2124,All help resources shall be searchable and categorized by user skill level.,0,1,0,1,0,0,0,synthetic_HCR
+2125,The application shall offer a text-to-speech mode for all instructional content.,1,1,0,0,0,0,0,synthetic_HCR
+2126,Users shall be able to export reports in multiple file formats for convenience.,0,1,0,0,0,0,0,synthetic_HCR
+2127,The system shall provide context-aware guidance when users encounter errors.,0,1,0,1,0,0,0,synthetic_HCR
+2128,The interface shall allow users to hide or show advanced options based on preference.,0,1,0,0,0,0,0,synthetic_HCR
+2129,Users shall receive weekly summaries highlighting system performance and recommendations.,0,1,0,1,1,0,0,synthetic_HCR
+2130,The system shall anonymize user feedback before sharing for analytics purposes.,0,0,0,0,1,0,0,synthetic_HCR
+2131,The application shall provide color-blind-friendly palettes for all UI themes.,1,1,0,0,0,0,0,synthetic_HCR
+2132,Users shall be able to preview AI suggestions before applying them to tasks.,0,1,0,1,0,0,0,synthetic_HCR
+2133,The system shall periodically review content algorithms to detect and mitigate bias.,0,0,1,0,1,0,0,synthetic_HCR
+2134,The interface shall support multiple display resolutions without losing clarity.,0,1,0,0,0,0,0,synthetic_HCR
+2135,Users shall be able to set personal thresholds for notifications and alerts.,0,1,0,0,0,0,0,synthetic_HCR
+2136,All system recommendations shall be traceable to their data sources for verification.,0,0,0,1,1,0,0,synthetic_HCR
+2137,The product shall provide simplified onboarding for first-time users with disabilities.,1,1,0,0,0,0,0,synthetic_HCR
+2138,Users shall be able to toggle AI explanations between concise and detailed views.,0,1,0,1,0,0,0,synthetic_HCR
+2139,The system shall prevent sharing of sensitive user data across untrusted modules.,0,0,0,0,1,0,0,synthetic_HCR
+2140,The interface shall highlight required fields and optional fields distinctly.,0,1,0,0,0,0,0,synthetic_HCR
+2141,Users shall be able to provide verbal commands for key system actions.,1,1,0,0,0,0,0,synthetic_HCR
+2142,All AI feedback shall be logged with time stamps for audit purposes.,0,0,0,0,1,0,0,synthetic_HCR
+2143,The system shall provide tooltips for icons unfamiliar to new users.,0,1,0,1,0,0,0,synthetic_HCR
+2144,Users shall be able to select preferred language dialects for content display.,0,1,0,0,0,0,1,synthetic_HCR
+2145,The system shall verify the accessibility of third-party integrated components.,1,0,0,0,1,0,0,synthetic_HCR
+2146,All AI-generated summaries shall include source references and reasoning.,0,0,0,1,1,0,0,synthetic_HCR
+2147,The application shall allow users to schedule adaptive learning sessions automatically.,0,1,0,0,0,0,0,synthetic_HCR
+2148,The system shall alert users when scheduled tasks conflict with prior commitments.,0,1,0,0,0,0,0,synthetic_HCR
+2149,Users shall be able to view a history of personalized system recommendations.,0,1,0,1,1,0,0,synthetic_HCR
+2150,The interface shall offer dark mode for extended usability and stress reduction.,0,1,0,0,0,1,0,synthetic_HCR
+2151,The system shall provide context-aware warnings for potentially harmful inputs.,0,1,0,1,0,1,0,synthetic_HCR
+2152,Users shall be able to adjust system-generated content density for readability.,1,1,0,0,0,0,0,synthetic_HCR
+2153,The system shall allow users to create personalized dashboards based on frequently used tools.,0,1,0,0,0,0,0,synthetic_HCR
+2154,All alerts shall include an estimated time to resolve the issue.,0,1,0,1,0,0,0,synthetic_HCR
+2155,The product shall provide voice-guided tutorials for complex workflows.,1,1,0,1,0,0,0,synthetic_HCR
+2156,Users shall be able to pause ongoing AI analyses and resume later.,0,1,0,0,0,0,0,synthetic_HCR
+2157,The system shall provide contextual help based on the current user activity.,0,1,0,1,0,0,0,synthetic_HCR
+2158,All notifications shall be prioritized according to urgency and user preferences.,0,1,0,0,0,0,0,synthetic_HCR
+2159,The interface shall include magnification options for all text and images.,1,1,0,0,0,0,0,synthetic_HCR
+2160,Users shall be able to request simplified explanations for system recommendations.,0,1,0,1,0,0,0,synthetic_HCR
+2161,The system shall log all configuration changes with user identifiers and timestamps.,0,0,0,0,1,0,0,synthetic_HCR
+2162,All instructional videos shall include captions and descriptive audio.,1,1,0,0,0,0,0,synthetic_HCR
+2163,The application shall provide automatic suggestions to improve workflow efficiency.,0,1,0,0,0,0,0,synthetic_HCR
+2164,Users shall receive reminders for completing incomplete tasks at regular intervals.,0,1,0,0,0,0,0,synthetic_HCR
+2165,The system shall allow users to reorder modules to match personal priorities.,0,1,0,0,0,0,0,synthetic_HCR
+2166,All AI outputs shall include confidence levels and explanatory notes.,0,0,0,1,1,0,0,synthetic_HCR
+2167,The interface shall highlight errors with color and descriptive text for clarity.,1,1,0,1,0,0,0,synthetic_HCR
+2168,Users shall be able to archive old recommendations for future reference.,0,1,0,0,0,0,0,synthetic_HCR
+2169,The system shall provide real-time feedback for interactive simulations.,0,1,0,1,0,0,0,synthetic_HCR
+2170,All dashboards shall allow resizing of panels to accommodate different screen sizes.,0,1,0,0,0,0,0,synthetic_HCR
+2171,The application shall support keyboard shortcuts for power users.,0,1,0,0,0,0,0,synthetic_HCR
+2172,Users shall be able to switch between simplified and detailed reporting views.,0,1,0,0,0,0,0,synthetic_HCR
+2173,The system shall automatically detect outdated data entries and prompt updates.,0,1,0,1,0,0,0,synthetic_HCR
+2174,All visualizations shall provide legends and descriptions for context.,1,1,0,1,0,0,0,synthetic_HCR
+2175,Users shall receive notifications for conflicts in scheduled tasks.,0,1,0,0,0,0,0,synthetic_HCR
+2176,The system shall provide haptic or visual feedback for critical actions.,1,1,0,0,0,0,0,synthetic_HCR
+2177,All AI-generated summaries shall include source citations for verification.,0,0,0,1,1,0,0,synthetic_HCR
+2178,"Users shall be able to customize system themes, including colors and fonts.",1,1,0,0,0,0,0,synthetic_HCR
+2179,The interface shall adapt automatically to different device orientations.,0,1,0,0,0,0,0,synthetic_HCR
+2180,The system shall offer text simplification options for complex content.,1,1,0,1,0,0,0,synthetic_HCR
+2181,All changes to sensitive settings shall require confirmation from the user.,0,1,0,0,1,0,0,synthetic_HCR
+2182,Users shall be able to compare previous and current AI recommendations side-by-side.,0,1,0,1,1,0,0,synthetic_HCR
+2183,The product shall automatically flag potentially misleading content.,0,0,0,1,1,1,0,synthetic_HCR
+2184,Users shall be able to export activity logs in CSV or PDF formats.,0,1,0,1,1,0,0,synthetic_HCR
+2185,The system shall provide adjustable animation speed for motion-sensitive users.,1,1,0,0,0,1,0,synthetic_HCR
+2186,All instructional content shall be reviewed for accessibility compliance.,1,1,0,0,1,0,0,synthetic_HCR
+2187,Users shall be able to reset interface customizations to default settings.,0,1,0,0,0,0,0,synthetic_HCR
+2188,The system shall alert users when AI predictions have low confidence.,0,1,0,1,1,0,0,synthetic_HCR
+2189,Users shall be able to navigate using voice commands for all main features.,1,1,0,0,0,0,0,synthetic_HCR
+2190,The product shall provide explanations for denied or restricted actions.,0,1,0,1,1,0,0,synthetic_HCR
+2191,The interface shall allow customization of tooltip display duration.,1,1,0,0,0,0,0,synthetic_HCR
+2192,Users shall be able to schedule automated reports for specific time intervals.,0,1,0,0,0,0,0,synthetic_HCR
+2193,The system shall provide multilingual support for all system messages.,0,1,0,0,0,0,1,synthetic_HCR
+2194,All critical AI decisions shall be logged and auditable by authorized personnel.,0,0,0,1,1,0,0,synthetic_HCR
+2195,Users shall receive periodic recommendations to optimize workflow efficiency.,0,1,0,0,0,0,0,synthetic_HCR
+2196,The interface shall allow dynamic resizing of font and UI elements.,1,1,0,0,0,0,0,synthetic_HCR
+2197,The system shall provide alerts when external data sources are unavailable or outdated.,0,1,0,1,1,0,0,synthetic_HCR
+2198,"All content shall include alternative formats for accessibility (audio, text, video).",1,1,0,0,0,0,0,synthetic_HCR
+2199,Users shall be able to create and manage personal tags for content organization.,0,1,0,0,0,0,0,synthetic_HCR
+2200,The system shall include conflict detection for overlapping user actions.,0,1,0,0,0,0,0,synthetic_HCR
+2201,All user-facing notifications shall include rationale and suggested next steps.,0,1,0,1,0,0,0,synthetic_HCR
+2202,The interface shall provide a preview mode for any system-generated changes.,0,1,0,1,0,0,0,synthetic_HCR
+2203,Users shall be able to report errors directly within the system interface.,0,1,0,0,1,0,0,synthetic_HCR
+2204,The system shall offer context-aware accessibility hints during task execution.,1,1,0,0,0,0,0,synthetic_HCR
+2205,"All AI-generated suggestions shall allow users to accept, reject, or modify before application.",0,1,0,0,1,0,0,synthetic_HCR
+2206,Users shall receive visual cues for system status changes in real-time.,1,1,0,1,0,0,0,synthetic_HCR
+2207,The product shall provide clear privacy notices for all data collection points.,0,1,0,1,1,0,0,synthetic_HCR
+2208,The system shall allow temporary suspension of notifications during focus periods.,0,1,0,0,0,1,0,synthetic_HCR
+2209,Users shall be able to revert automated content changes to the previous state.,0,1,0,0,1,0,0,synthetic_HCR
+2210,The interface shall support customizable layouts for different device types.,0,1,0,0,0,0,0,synthetic_HCR
+2211,The system shall provide visual indicators for tasks requiring urgent attention.,0,1,0,1,0,0,0,synthetic_HCR
+2212,Users shall be able to annotate AI recommendations with private notes for reference.,0,1,0,0,0,0,0,synthetic_HCR
+2213,The system shall provide personalized learning paths based on user activity.,0,1,0,0,0,0,0,synthetic_HCR
+2214,Users shall receive context-sensitive guidance when performing unfamiliar tasks.,0,1,0,1,0,0,0,synthetic_HCR
+2215,The interface shall include a high-contrast mode for visually impaired users.,1,1,0,0,0,0,0,synthetic_HCR
+2216,All AI alerts shall include actionable recommendations alongside explanations.,0,1,0,1,0,0,0,synthetic_HCR
+2217,Users shall be able to configure notification channels based on preference.,0,1,0,0,0,0,0,synthetic_HCR
+2218,The system shall automatically archive inactive projects after a defined period.,0,1,0,0,0,0,0,synthetic_HCR
+2219,All dashboards shall allow dynamic filtering and sorting of displayed data.,0,1,0,0,0,0,0,synthetic_HCR
+2220,Users shall receive reminders for pending approvals at scheduled intervals.,0,1,0,0,0,0,0,synthetic_HCR
+2221,The interface shall provide visual feedback for all interactive elements.,0,1,0,0,0,0,0,synthetic_HCR
+2222,All AI-driven content shall include a confidence rating and optional user override.,0,1,0,1,1,0,0,synthetic_HCR
+2223,Users shall be able to merge duplicate entries with a single confirmation action.,0,1,0,0,0,0,0,synthetic_HCR
+2224,The system shall provide offline access to frequently used modules.,0,1,0,0,0,0,0,synthetic_HCR
+2225,All sensitive actions shall require multi-factor authentication.,0,0,0,0,1,0,0,synthetic_HCR
+2226,The product shall provide localized instructions for non-native language users.,0,1,0,1,0,0,1,synthetic_HCR
+2227,Users shall be able to group notifications by category or urgency level.,0,1,0,0,0,0,0,synthetic_HCR
+2228,The system shall provide keyboard shortcuts for all frequently used functions.,1,1,0,0,0,0,0,synthetic_HCR
+2229,All AI outputs shall be stored with version history for traceability.,0,0,0,1,1,0,0,synthetic_HCR
+2230,Users shall be able to request clarification for unclear system recommendations.,0,1,0,1,0,0,0,synthetic_HCR
+2231,The interface shall support gesture controls for touch-enabled devices.,0,1,0,0,0,0,0,synthetic_HCR
+2232,The system shall highlight conflicts between user input and existing rules.,0,1,0,1,0,0,0,synthetic_HCR
+2233,All forms shall provide inline error messages with suggested corrections.,0,1,0,1,0,0,0,synthetic_HCR
+2234,Users shall be able to save custom views for repeated tasks.,0,1,0,0,0,0,0,synthetic_HCR
+2235,The system shall provide adaptive layout adjustments based on device size and orientation.,0,1,0,0,0,0,0,synthetic_HCR
+2236,All AI-driven alerts shall be auditable and traceable by administrators.,0,0,0,1,1,0,0,synthetic_HCR
+2237,Users shall be able to temporarily mute notifications during focus sessions.,0,1,0,0,0,1,0,synthetic_HCR
+2238,The interface shall allow real-time collaboration between multiple users.,0,1,0,0,0,0,0,synthetic_HCR
+2239,"All instructional content shall include accessible alternatives (text, audio, visual).",1,1,0,0,0,0,0,synthetic_HCR
+2240,The system shall provide visual indicators for task progress and completion.,0,1,0,1,0,0,0,synthetic_HCR
+2241,Users shall be able to schedule recurring reminders for key actions.,0,1,0,0,0,0,0,synthetic_HCR
+2242,The product shall automatically flag inconsistent or contradictory inputs.,0,1,0,1,0,0,0,synthetic_HCR
+2243,Users shall be able to customize their homepage with frequently accessed modules.,0,1,0,0,0,0,0,synthetic_HCR
+2244,The system shall provide optional guided tours for new feature releases.,0,1,0,1,0,0,0,synthetic_HCR
+2245,All AI predictions shall be accompanied by visual explanation graphs.,0,1,0,1,1,0,0,synthetic_HCR
+2246,Users shall be able to approve or reject automated suggestions with a single click.,0,1,0,0,0,0,0,synthetic_HCR
+2247,The interface shall support multiple accessibility profiles for different user needs.,1,1,0,0,0,0,0,synthetic_HCR
+2248,The system shall automatically back up critical user data daily.,0,0,0,0,1,0,0,synthetic_HCR
+2249,Users shall receive alerts when system usage exceeds predefined thresholds.,0,1,0,1,0,1,0,synthetic_HCR
+2250,The application shall provide clear labeling for all interactive controls.,0,1,0,0,0,0,0,synthetic_HCR
+2251,All AI content recommendations shall include an explanation for transparency.,0,0,0,1,1,0,0,synthetic_HCR
+2252,Users shall be able to revert changes made to shared content within a limited time window.,0,1,0,0,1,0,0,synthetic_HCR
+2253,The system shall include predictive text suggestions for faster data entry.,0,1,0,0,0,0,0,synthetic_HCR
+2254,All notifications shall include a snooze option for deferred attention.,0,1,0,0,0,0,0,synthetic_HCR
+2255,The interface shall provide audio feedback for critical system events.,1,1,0,0,0,0,0,synthetic_HCR
+2256,Users shall be able to tag and categorize content for personalized organization.,0,1,0,0,0,0,0,synthetic_HCR
+2257,The system shall provide automated error detection and highlight affected areas.,0,1,0,1,0,0,0,synthetic_HCR
+2258,All forms shall include contextual tooltips for complex input fields.,0,1,0,1,0,0,0,synthetic_HCR
+2259,Users shall be able to create custom workflows combining multiple modules.,0,1,0,0,0,0,0,synthetic_HCR
+2260,The system shall provide adaptive recommendations based on user behavior trends.,0,1,0,0,0,0,0,synthetic_HCR
+2261,All AI-generated content shall be reviewable and editable before publication.,0,1,0,0,1,0,0,synthetic_HCR
+2262,Users shall be able to configure alert thresholds according to personal risk tolerance.,0,1,0,0,0,1,0,synthetic_HCR
+2263,The interface shall provide visual grouping of related information for clarity.,0,1,0,0,0,0,0,synthetic_HCR
+2264,The system shall offer contextual privacy warnings when sharing sensitive data.,0,1,0,1,1,0,0,synthetic_HCR
+2265,Users shall be able to synchronize settings across multiple devices automatically.,0,1,0,0,0,0,0,synthetic_HCR
+2266,All AI-driven suggestions shall include a 'reasoning trace' showing decision steps.,0,1,0,1,1,0,0,synthetic_HCR
+2267,The application shall allow temporary switching to a distraction-free mode.,0,1,0,0,0,1,0,synthetic_HCR
+2268,Users shall be able to export visualizations in multiple file formats.,0,1,0,0,0,0,0,synthetic_HCR
+2269,The system shall automatically adapt content layout for different screen sizes.,0,1,0,0,0,0,0,synthetic_HCR
+2270,All system messages shall be written in plain language with culturally neutral terms.,0,1,0,1,0,0,1,synthetic_HCR
+2271,Users shall be able to configure recurring system maintenance notifications.,0,1,0,0,0,0,0,synthetic_HCR
+2272,The interface shall provide optional visual cues for neurodiverse users.,1,1,0,0,0,0,0,synthetic_HCR
+2273,Safety-critical interfaces shall prioritize human operator awareness over automation efficiency.,0,1,0,0,1,1,0,synthetic_HCR
+2274,Alarm systems shall accommodate hearing impairments without compromising safety response time.,1,1,0,0,0,1,0,synthetic_HCR
+2275,The system shall provide clear escalation paths when automated safety systems fail.,0,1,0,1,1,1,0,synthetic_HCR
+2276,Situational awareness displays shall adapt to individual operator experience levels.,0,1,0,1,0,1,0,synthetic_HCR
+2277,Safety-critical decisions shall preserve human oversight and final authority.,0,1,0,0,1,1,0,synthetic_HCR
+2278,The system shall log all human-machine interactions during safety-critical events.,0,0,0,0,1,1,0,synthetic_HCR
+2279,Interface design shall minimize mode confusion in high-stress operating conditions.,0,1,0,0,0,1,0,synthetic_HCR
+2280,Safety protocols shall accommodate neurodivergent thinking patterns and processing speeds.,1,1,0,0,0,1,0,synthetic_HCR
+2281,The system shall provide immediate feedback for all safety-critical operator actions.,0,1,0,1,0,1,0,synthetic_HCR
+2282,Emergency response interfaces shall function under degraded sensory conditions.,1,1,0,0,0,1,0,synthetic_HCR
+2283,The system shall prevent automation bias by requiring active human verification.,0,1,0,0,1,1,0,synthetic_HCR
+2284,Fatigue monitoring shall trigger automatic workload redistribution among team members.,0,1,0,0,0,1,0,synthetic_HCR
+2285,Safety communication shall use culturally appropriate urgency indicators.,0,1,0,0,0,1,1,synthetic_HCR
+2286,Interface layouts shall accommodate left-handed operators in emergency scenarios.,1,1,0,0,0,0,0,synthetic_HCR
+2287,The system shall provide alternative input methods when primary interfaces are compromised.,1,1,0,0,0,1,0,synthetic_HCR
+2288,Human-centered design shall prioritize operator well-being over system optimization.,0,1,0,0,0,1,0,synthetic_HCR
+2289,The system shall detect and compensate for operator stress-induced performance degradation.,0,1,0,0,0,1,0,synthetic_HCR
+2290,Emergency interfaces shall support gesture-based operation during glove or equipment use.,1,1,0,0,0,1,0,synthetic_HCR
+2291,The system shall provide contextual safety guidance adapted to operator expertise.,0,1,0,1,0,1,0,synthetic_HCR
+2292,Safety-critical software shall undergo bias testing with diverse operator populations.,0,0,1,0,1,1,1,synthetic_HCR
+2293,Human factors shall inform the design of all automated decision-making interfaces.,0,1,0,0,0,0,0,synthetic_HCR
+2294,The system shall maintain safety functionality across multiple accessibility accommodation modes.,1,1,0,0,0,1,0,synthetic_HCR
+2295,Emergency response protocols shall accommodate family and cultural notification preferences.,0,1,0,0,0,1,1,synthetic_HCR
+2296,Safety interfaces shall provide clear status information without cognitive overload.,0,1,0,1,0,1,0,synthetic_HCR
+2297,The system shall support collaborative decision-making across diverse teams or specialties.,0,1,0,0,0,0,0,synthetic_HCR
+2298,Accessibility-first design shall drive system interface architecture.,1,1,0,0,0,0,0,synthetic_HCR
+2299,The system shall detect operator confusion and provide immediate clarification.,0,1,0,1,0,1,0,synthetic_HCR
+2300,Human dignity shall be preserved during emergency evacuation and safety procedures.,0,1,0,0,0,1,0,synthetic_HCR
+2301,The system shall provide safety information in multiple sensory modalities simultaneously.,1,1,0,0,0,1,0,synthetic_HCR
+2302,Interfaces shall accommodate vision impairments without compromising response time.,1,1,0,0,0,1,0,synthetic_HCR
+2303,Human autonomy shall be preserved even in automated safety override situations.,0,1,0,0,1,1,0,synthetic_HCR
+2304,Trauma-informed design shall guide post-incident interface and communication protocols.,0,1,0,0,0,1,0,synthetic_HCR
+2305,The system shall ensure safety-critical information remains accessible during system degradation.,0,1,0,0,1,1,0,synthetic_HCR
+2306,Fail-safe design principles shall prioritize human life over equipment preservation.,0,0,0,0,0,1,0,synthetic_HCR
+2307,The system shall provide manual override capabilities for all automated safety functions.,0,1,0,0,1,1,0,synthetic_HCR
+2308,Safety displays shall accommodate color-blind operators without information loss.,1,1,0,0,0,0,0,synthetic_HCR
+2309,Graceful degradation shall maintain core safety functions during partial system failures.,0,0,0,0,1,1,0,synthetic_HCR
+2310,The system shall detect and alert to operator incapacitation within 30 seconds.,0,0,0,0,0,1,0,synthetic_HCR
+2311,Safety-critical data visualization shall respect cognitive processing limitations.,1,1,0,0,0,1,0,synthetic_HCR
+2312,The system shall provide independent verification paths for critical safety decisions.,0,1,0,0,1,1,0,synthetic_HCR
+2313,Operator well-being monitoring shall inform shift scheduling and workload distribution.,0,1,0,0,0,1,0,synthetic_HCR
+2314,Safety procedures shall accommodate religious and cultural observance requirements.,0,1,0,0,0,1,1,synthetic_HCR
+2315,The system shall maintain audit trails for all safety-critical human decisions.,0,0,0,0,1,1,0,synthetic_HCR
+2316,Inclusive design shall ensure system usability across age demographics.,0,1,1,0,0,0,1,synthetic_HCR
+2317,The system shall support multi-language safety communications in emergency scenarios.,0,1,0,0,0,1,1,synthetic_HCR
+2318,Human factors analysis shall drive system performance requirements.,0,1,0,0,0,0,0,synthetic_HCR
+2319,Safety training shall accommodate learning disabilities without compromising competency.,1,1,0,0,0,1,0,synthetic_HCR
+2320,The system shall detect and prevent unsafe actions resulting from cognitive bias.,0,1,0,0,0,1,0,synthetic_HCR
+2321,Trauma-sensitive design shall inform post-accident medical care interfaces.,0,1,0,0,0,1,0,synthetic_HCR
+2322,Safety-critical interfaces shall function reliably under extreme environmental stress.,0,1,0,0,1,1,0,synthetic_HCR
+2323,Human dignity shall be maintained during safety compliance monitoring.,0,1,0,0,1,1,0,synthetic_HCR
+2324,The system shall support collaborative decision-making across organizational hierarchies.,0,1,0,0,0,0,0,synthetic_HCR
+2325,Safety protocols shall respect indigenous concepts of environmental stewardship.,0,0,0,0,0,1,1,synthetic_HCR
+2326,The system shall monitor and alert to operator fatigue before performance degradation.,0,1,0,0,0,1,0,synthetic_HCR
+2327,Safety-critical information shall be presented without cultural or linguistic bias.,0,1,1,0,0,0,1,synthetic_HCR
+2328,The system shall provide redundant communication methods for safety-critical alerts.,0,1,0,0,1,1,0,synthetic_HCR
+2329,Safety interfaces shall accommodate tremor and fine motor control variations.,1,1,0,0,0,1,0,synthetic_HCR
+2330,The system shall preserve operator autonomy while enforcing safety constraints.,0,1,0,0,1,1,0,synthetic_HCR
+2331,Emergency response protocols shall respect family notification and cultural practices.,0,1,0,0,0,1,1,synthetic_HCR
+2332,The system shall detect and prevent unsafe shortcuts in routine safety procedures.,0,1,0,0,1,1,0,synthetic_HCR
+2333,Barrier-free design shall ensure safety system accessibility during emergencies.,1,1,0,0,0,1,0,synthetic_HCR
+2334,The system shall provide context-aware safety guidance based on operator experience.,0,1,0,1,0,1,0,synthetic_HCR
+2335,Safety communication shall adapt to stress-induced changes in comprehension ability.,0,1,0,1,0,1,0,synthetic_HCR
+2336,Human error prediction models shall inform proactive safety intervention strategies.,0,0,0,0,0,1,0,synthetic_HCR
+2337,Software shall undergo cultural bias testing with diverse operator groups.,0,0,1,0,1,0,1,synthetic_HCR
+2338,The system shall support rapid safety protocol adaptation during crisis situations.,0,1,0,0,0,1,0,synthetic_HCR
+2339,Inclusive safety design shall accommodate neurodivergent information processing patterns.,1,1,0,0,0,1,0,synthetic_HCR
+2340,The system shall provide safety performance feedback without undermining operator confidence.,0,1,0,1,0,1,0,synthetic_HCR
+2341,The system shall provide real-time emotional state detection to prevent user burnout during intensive tasks.,0,1,0,0,0,1,0,synthetic_HCR
+2342,Software interfaces shall automatically adapt complexity levels based on user cognitive load measurements.,0,1,0,0,0,1,0,synthetic_HCR
