@@ -1,0 +1,11 @@
+{
+  "baseline_threshold": 0.53,
+  "selected_threshold": 0.1,
+  "selection": "validation binary F1; ties higher recall, closest to baseline, lower threshold",
+  "model_sha256": "c2ef8a5fe24441f01684d0bc8141b2421ac649ee9a4b4c03205094037720f99f",
+  "dataset_sha256": {
+    "validation": "bfbf77648f027cacfd3e7500a11e2640bcbb8e2ec86d4dd934346cdb9263fc0e",
+    "cchit_test": "cd06e53a6a81936048b47148bd84d964c3b4fc57958ee609b8c6d5789cea63e0",
+    "supplemental_test": "08dcee6eb37a11e5075be3f4be1d92e2e2b09ed30f98238e579edd62bd5a8d7a"
+  }
+}

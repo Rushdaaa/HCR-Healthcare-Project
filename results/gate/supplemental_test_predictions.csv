@@ -1,0 +1,36 @@
+id,content,AC,US,FA,EX,TR,WB,IN,case_type,true_hcr,p_hcr,pred_baseline,error_baseline,pred_selected,error_selected
+2343,Self check-in kiosks shall offer an audio-guided mode with a tactile keypad for patients who are blind or have low vision.,1,0,0,0,0,0,0,AC positive,1,0.8475761001053276,1,,1,
+2344,"The system shall provide text alternatives for all clinical images, charts and trend graphs displayed to patients.",1,0,0,0,0,0,0,AC positive,1,0.46136425139688103,0,FN,1,
+2345,"All medication administration functions shall be fully operable by keyboard alone, for users who cannot use a mouse or touch input.",1,0,0,0,0,0,0,AC positive,1,0.6918559963176155,1,,1,
+2346,Patient education videos shall include synchronized captions and a text transcript for users who are deaf or hard of hearing.,1,0,0,0,0,0,0,AC positive,1,0.7399263697177959,1,,1,
+2347,"The system shall not rely on colour alone to distinguish normal from abnormal results, so that users with colour vision deficiency can identify them.",1,0,0,0,0,0,0,AC positive,1,0.6866807790521829,1,,1,
+2348,The patient portal shall be compatible with switch-access and voice-control assistive technologies for users with limited motor function.,1,0,0,0,0,0,0,AC positive,1,0.5928151979799768,1,,1,
+2349,Consent forms shall be available in an easy-read format for patients with cognitive or learning disabilities.,1,0,0,0,0,0,0,AC positive,1,0.7030565323247457,1,,1,
+2350,Portal session time limits shall be extendable by users who need more time to read or enter information because of a disability.,1,0,0,0,0,0,0,AC positive,1,0.6660700428652873,1,,1,
+2351,The system shall make archived laboratory results accessible to clinicians within five seconds of a request.,0,0,0,0,0,0,0,AC contrast,0,0.2449516419276463,0,,1,FP
+2352,"The patient portal layout shall adapt automatically to phone, tablet and desktop screen sizes.",0,1,0,0,0,0,0,AC contrast,1,0.6424361088044174,1,,1,
+2353,The system shall provide keyboard shortcuts so that experienced clinicians can enter frequently used orders faster.,0,1,0,0,0,0,0,AC contrast,1,0.5643701718336418,1,,1,
+2354,The system shall support voice dictation of clinical notes with subsequent transcription to text.,0,0,0,0,0,0,0,AC contrast,0,0.6743851613596636,1,FP,1,FP
+2355,Waiting times produced by the referral prioritisation algorithm shall be checked for unjustified differences between rural and urban patients.,0,0,1,0,0,0,0,FA positive,1,0.6518826821875412,1,,1,
+2356,The triage queue shall not use a patient's insurance status or ability to pay as an input when prioritising referrals.,0,0,1,0,0,0,0,FA positive,1,0.25570112000423467,0,FN,1,
+2357,"The appointment-scheduling algorithm shall allocate available slots without systematically disadvantaging patients by age, sex, ethnicity or postcode.",0,0,1,0,0,0,0,FA positive,1,0.3587609354789875,0,FN,1,
+2358,Clinical decision support shall be tested to confirm that patients with the same clinical presentation receive the same treatment recommendations regardless of demographic group.,0,0,1,0,0,0,0,FA positive,1,0.5850703561170199,1,,1,
+2359,Predicted no-show risk shall not result in patients from any demographic group being offered fewer or less convenient appointment slots.,0,0,1,0,0,0,0,FA positive,1,0.2684572582163795,0,FN,1,
+2360,"The diagnostic image analysis model shall be trained on data that is representative across skin tones, and shall achieve comparable accuracy for each skin-tone group.",0,0,1,0,0,0,0,FA positive,1,0.6819446935346423,1,,1,
+2361,The system shall not apply race-based correction factors in computed clinical scores (e.g. eGFR) unless a clinical justification has been configured by the organisation.,0,0,1,0,0,0,0,FA positive,1,0.25356340046771847,0,FN,1,
+2362,The system shall capture patient sex and date of birth as discrete data fields in the patient record.,0,0,0,0,0,0,0,FA contrast,0,0.14612406723486734,0,,1,FP
+2363,The system shall provide the ability to generate reports filtered by patient age group and gender.,0,0,0,0,0,0,0,FA contrast,0,0.4984646614485269,0,,1,FP
+2364,The system shall check the ordered dose against age- and weight-based dose ranges and alert the clinician when a paediatric dose falls outside the range.,0,0,0,0,0,1,0,FA contrast,1,0.24084138765604257,0,FN,1,
+2365,The clinical risk prediction model shall display the main factors contributing to each patient's risk score.,0,0,0,1,0,0,0,FA contrast,1,0.3153783592173486,0,FN,1,
+2366,Appointment reminder messages shall be sent in the language the patient selected at registration.,0,0,0,0,0,0,1,IN positive,1,0.3396214176935831,0,FN,1,
+2367,"The system shall record whether a patient needs an interpreter and the language required, and include this in appointment bookings.",0,0,0,0,0,0,1,IN positive,1,0.2865891770198151,0,FN,1,
+2368,The patient registration form shall allow recording of a preferred name and pronouns separately from the legal name and administrative sex.,0,0,0,0,0,0,1,IN positive,1,0.29041139036542235,0,FN,1,
+2369,"The system shall allow recording of more than two parents or guardians, and of non-traditional family relationships, in a patient's contact record.",0,0,0,0,0,0,1,IN positive,1,0.2605125342435993,0,FN,1,
+2370,"Inpatient meal ordering shall support religious and cultural dietary requirements such as halal, kosher and vegetarian diets.",0,0,0,0,0,0,1,IN positive,1,0.42498810247650876,0,FN,1,
+2371,Appointment scheduling shall allow patients to indicate religious observances or cultural events during which they are unavailable.,0,0,0,0,0,0,1,IN positive,1,0.46920616589955133,0,FN,1,
+2372,"The system shall support names that do not follow a given-name/family-name structure, including single names, multiple family names and non-Latin scripts.",0,0,0,0,0,0,1,IN positive,1,0.40907119594388774,0,FN,1,
+2373,The patient record shall allow recording of a patient's use of traditional or community healing practices alongside prescribed treatment.,0,0,0,0,0,0,1,IN positive,1,0.4730412262485816,0,FN,1,
+2374,The system shall translate local laboratory codes to standard vocabularies such as LOINC when exchanging results with external systems.,0,0,0,0,0,0,0,IN contrast,0,0.15061379601266997,0,,1,FP
+2375,The system shall synchronise clocks across all sites and store all timestamps in UTC.,0,0,0,0,0,0,0,IN contrast,0,0.19049764600625746,0,,1,FP
+2376,The system shall record the name and contact details of the patient's personal representative.,0,0,0,0,0,0,0,IN contrast,0,0.1318319418488744,0,,1,FP
+2377,The system shall support messaging between members of a multidisciplinary care team.,0,0,0,0,0,0,0,IN contrast,0,0.7031219950984097,1,FP,1,FP
