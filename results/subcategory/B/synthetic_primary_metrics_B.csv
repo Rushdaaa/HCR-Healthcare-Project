@@ -1,0 +1,2 @@
+Experiment,Dataset,Threshold,Macro_Precision_AC_FA_IN,Macro_Recall_AC_FA_IN,Macro_F1_AC_FA_IN
+B,Synthetic Healthcare Test,0.8,0.9047619047619048,0.33928571428571425,0.4388888888888889

@@ -1,0 +1,2 @@
+Experiment,Dataset,Threshold,Primary_Tags,Macro_Precision,Macro_Recall,Macro_F1,Samples
+A,synthetic,0.65,"AC,FA,IN",0.6444444444444445,0.5952380952380952,0.6084656084656085,35
