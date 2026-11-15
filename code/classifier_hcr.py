@@ -10,6 +10,7 @@ from sklearn.ensemble import RandomForestClassifier
 from pathlib import Path
 from functools import lru_cache
 import joblib
+from config import HCR_MODEL_FILENAME
 
 # ---------- TRAINING SECTION (run once to create model) ----------
 def train_and_save_hcr_model():
@@ -64,7 +65,7 @@ SUBTAGS = ["AC","US","FA","EX","TR","WB","IN"]
 
 # Paths
 ROOT = Path(__file__).resolve().parents[1]          # RESEARCHTOOL/
-HCR_MODEL_PATH = ROOT / "models" / "hcr_model.pkl"
+HCR_MODEL_PATH = ROOT / "models" / HCR_MODEL_FILENAME
 
 @lru_cache(maxsize=1)
 def _sbert():
@@ -99,7 +100,10 @@ def _hcr_model():
     """
     if not HCR_MODEL_PATH.exists():
         raise FileNotFoundError(f"Missing HCR subtag model at {HCR_MODEL_PATH}")
-    return joblib.load(HCR_MODEL_PATH)
+    model = joblib.load(HCR_MODEL_PATH)
+    if len(model.estimators_) != len(SUBTAGS):
+        raise ValueError("HCR model output count does not match SUBTAGS")
+    return model
 
 def hcr_subtag_probabilities(text: str) -> dict:
     """
@@ -140,7 +144,8 @@ def hcr_subtag_probabilities(text: str) -> dict:
     for tag, est in zip(SUBTAGS, model.estimators_):
         # Each estimator is a binary classifier with predict_proba method
         # predict_proba returns [P(negative), P(positive)]
-        p = est.predict_proba(emb)[0][1]  # Extract P(positive class)
+        classes = list(est.classes_)
+        p = est.predict_proba(emb)[0][classes.index(1)] if 1 in classes else 0.0
         probs[tag] = float(p)  # Convert numpy float to Python float
     
     return probs

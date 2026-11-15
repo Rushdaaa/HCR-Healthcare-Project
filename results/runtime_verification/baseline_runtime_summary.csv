@@ -1,0 +1,3 @@
+profile,dataset,n,model,gate_threshold,tag_threshold,gate_probability_matches,gate_decision_matches,tag_matches,subtag_probability_matches,macro_precision,macro_recall,macro_f1
+baseline,cchit,235,hcr_model.pkl,0.53,0.65,235,235,235,235,0.08846153846153847,0.16346153846153846,0.10989010989010989
+baseline,synthetic,35,hcr_model.pkl,0.53,0.65,35,35,35,35,0.2333333333333333,0.2916666666666667,0.25925925925925924

@@ -1,0 +1,236 @@
+id,content,AC,US,FA,EX,TR,WB,IN,p_hcr,gate_pass,AC_predicted,US_predicted,FA_predicted,EX_predicted,TR_predicted,WB_predicted,IN_predicted
+57,The system shall display patient annotations in a manner which distinguishes them from other content in the system.,0,0,0,0,0,0,0,0.5078117492697108,1,0,0,0,0,0,0,0
+60,The system shall have the ability to provide a view of active orders for an individual patient.,0,0,0,0,0,0,0,0.2753807965253447,1,0,0,0,0,0,0,0
+62,The system shall have the ability to provide access to patient-specific test and procedure instructions that can be customized by the physician or health organization these instructions are to be given to the filler of the order.  These instructions may reside within the system or be provided through links to external sources.,0,0,0,0,0,0,0,0.1999446124368926,1,0,0,0,0,0,0,0
+63,The system shall have the ability to provide access to patient-specific test and procedure instructions that can be customized by the physician or health organization these instructions are to be given to the patient.  These instructions may reside within the system or be provided through links to external sources.,0,0,0,0,0,0,0,0.2621613055705647,1,0,0,0,0,0,0,0
+65,The system shall have the ability to provide access to test and procedure instructions that can be customized by the physician or health organization. These instructions may reside within the system or be provided through links to external sources.,0,0,0,0,0,0,0,0.2543503085746575,1,0,0,0,0,0,0,0
+70,The system shall have the capacity to retain all recorded data in the production data base or archive for the minimum required per law.,0,0,0,0,0,0,0,0.069500249112976,0,0,0,0,0,0,0,0
+73,The system shall provide a means to document a patient's dispute with information currently in their chart.,0,0,0,0,1,0,0,0.408518362995661,1,0,0,0,0,1,0,0
+75,The system shall provide access to clinical images.  They must be accessible from within the patient's chart and labeled and date-time stamped or included in a patient encounter document.  These images may be stored within the system or be provided through direct linkage to external sources.,0,0,0,0,0,0,0,0.0826098921975282,0,0,0,0,0,0,0,0
+80,The system shall provide protection to maintain the integrity of clinical data during concurrent access.,0,0,0,0,0,0,0,0.2066538993145109,1,0,0,0,0,1,0,0
+86,The system shall provide the ability for concurrent users to simultaneously view the same record.,0,0,0,0,0,0,0,0.1585527595548439,1,0,0,0,0,0,0,0
+100,"The system shall provide the ability to associate orders, medications and notes with one or more codified problems.",0,0,0,0,0,0,0,0.3994840963198043,1,0,0,0,0,0,0,0
+106,"The system shall provide the ability to automatically generate an electronic reminder to the patient or the patient's guardian of disease management, preventive, or wellness services that are due.",0,0,0,0,0,1,0,0.6546067531650888,1,0,0,0,0,0,0,0
+107,"The system shall provide the ability to automatically generate letters to remind the patient or the patient's guardian of disease management, preventive, or wellness services that are due.",0,0,0,0,0,1,0,0.4158335285990792,1,0,0,0,0,0,0,0
+114,The system shall provide the ability to capture and store external documents.,0,0,0,0,0,0,0,0.1097109617351371,1,0,0,0,0,1,0,0
+116,"The system shall provide the ability to capture appropriate order entry detail, including associated diagnosis.",0,0,0,0,0,0,0,0.2909092432927066,1,0,0,0,0,0,0,0
+117,"The system shall provide the ability to capture common content for prescription details including strength, sig, quantity, and refills to be selected by the ordering clinician.",0,0,0,0,0,0,0,0.28685190500394,1,0,0,0,0,0,0,0
+122,The system shall provide the ability to capture patient history in a standard coded form.,0,0,0,0,0,0,0,0.3293215485699812,1,0,0,0,0,0,0,0
+123,"The system shall provide the ability to capture patient vital signs, including blood pressure, heart rate, respiratory rate, height, and weight, as discrete data.",0,0,0,0,0,0,0,0.332457068619493,1,0,0,0,0,0,0,0
+132,The system shall provide the ability to check for potential interactions between medications ordered for administration (as opposed to prescriptions) and current medications and alert the user at the time of ordering if potential interactions exist.,0,0,0,0,0,1,0,0.3236041363735505,1,0,0,0,0,0,1,0
+138,The system shall provide the ability to create and assign tasks by user or user role.,0,0,0,0,0,0,0,0.2975829276672451,1,0,0,0,0,0,0,0
+140,The system shall provide the ability to create and maintain a directory of clinical personnel external to the organization who are not users of the system to facilitate communication and information exchange.,0,0,0,0,0,0,0,0.1006385421091698,1,0,0,0,0,0,0,0
+144,The system shall provide the ability to create prescription or other medication orders with sufficient information for correct filling and dispensing by a pharmacy.,0,0,0,0,0,0,0,0.0888587241306584,0,0,0,0,0,0,0,0
+150,The system shall provide the ability to define one or more reports as the formal health record for disclosure purposes.,0,0,0,0,1,0,0,0.3697968253100185,1,0,0,0,0,1,0,0
+151,The system shall provide the ability to designate a task as completed.,0,0,0,0,0,0,0,0.5182131596082037,1,0,0,0,0,0,0,0
+153,The system shall provide the ability to display alerts based on established guidelines.,0,0,0,0,0,0,0,0.9101503631425863,1,0,0,0,0,0,0,0
+157,"The system shall provide the ability to display CCD documents, using a subset of the HITSP C32 specification for Medication and Immunization History information and file them as intact documents in the EHR",0,0,0,0,0,0,0,0.1239739236631405,1,0,0,0,0,0,0,0
+161,The system shall provide the ability to display documentation.,0,0,0,0,0,0,0,0.4988111056566895,1,0,0,0,0,0,0,0
+166,The system shall provide the ability to display medication history for the patient.,0,0,0,0,0,0,0,0.2424015836287097,1,0,0,0,0,0,0,0
+170,"The system shall provide the ability to display reminders for disease management, preventive and wellness services in the patient record.",0,0,0,0,0,1,0,0.5012219956675101,1,0,0,0,0,0,0,0
+172,The system shall provide the ability to display user created instructions and/or prompts when ordering diagnostic tests or procedures.,0,0,0,0,0,0,0,0.4752795584858924,1,0,0,0,0,0,0,0
+207,The system shall provide the ability to generate reports regarding multiple patients (e.g. diabetes roster).,0,0,0,0,0,0,0,0.2186996938507121,1,0,0,0,0,0,0,0
+211,The system shall provide the ability to identify and maintain patient or patient proxy completed clinical information.,0,0,0,0,0,0,0,0.163169976686376,1,0,0,0,0,0,0,0
+215,"The system shall provide the ability to identify medication samples dispensed, including lot number and expiration date.",0,0,0,0,0,0,0,0.0738190454159905,0,0,0,0,0,0,0,0
+217,"The system shall provide the ability to identify preventive services, tests or counseling that are due on an individual patient.",0,0,0,0,0,1,0,0.5497809078734871,1,0,0,0,0,0,0,0
+220,The system shall provide the ability to import data into the system.,0,0,0,0,0,0,0,0.0972624715742768,0,0,0,0,0,0,0,0
+229,The system shall provide the ability to individualize alerts to address a patient's specific clinical situation.,0,0,0,0,0,0,0,0.7923515123081954,1,0,0,0,0,0,0,0
+230,"The system shall provide the ability to launch DICOM image viewer, may be web-based.",0,0,0,0,0,0,0,0.041632040457952,0,0,0,0,0,0,0,0
+239,The system shall provide the ability to maintain medication ordering dates.,0,0,0,0,0,0,0,0.1837991123304622,1,0,0,0,0,0,0,0
+242,The system shall provide the ability to maintain the resolution date of the problem.,0,0,0,0,0,0,0,0.1961910412113111,1,0,0,0,0,0,0,0
+246,"The system shall provide the ability to modify site-specific standard care plan, protocol, and guideline documents obtained from outside sources.",0,0,0,0,0,0,0,0.6648388852136111,1,0,0,0,0,0,0,0
+247,"The system shall provide the ability to modify the guidelines, criteria or rules that trigger the reminders.",0,0,0,0,0,0,0,0.7433379478131529,1,0,0,0,0,0,0,0
+249,"The system shall provide the ability to notify the provider that patients are due or are overdue for disease management, preventive or wellness services.",0,0,0,0,0,1,0,0.4470200637914117,1,0,0,0,0,0,1,0
+252,The system shall provide the ability to order radiology tests,0,0,0,0,0,0,0,0.1750512727412707,1,0,0,0,0,0,0,0
+256,The system shall provide the ability to prevent specified user(s) from accessing a designated patient's chart.,0,0,0,0,1,0,0,0.2420386713124772,1,0,0,0,0,0,0,0
+267,The system shall provide the ability to receive clinical trial protocol and templates for data collection,0,0,0,0,0,0,0,0.0888010994330575,0,0,0,0,0,0,0,0
+269,"The system shall provide the ability to receive imaging reports and view images, includes ECG and other images as well as radiology",0,0,0,0,0,0,0,0.2752444206934881,1,0,0,0,0,0,0,0
+273,The system shall provide the ability to receive scheduling information from a scheduling system,0,0,0,0,0,0,0,0.0839073054885734,0,0,0,0,0,0,0,0
+274,The system shall provide the ability to receive units using a defined vocabulary for lab results,0,0,0,0,0,0,0,0.2438161048442936,1,0,0,0,0,0,0,0
+285,The system shall provide the ability to record the user ID and date of all updates to the problem list.,0,0,0,0,1,0,0,0.1589205125117991,1,0,0,0,0,0,0,0
+288,The system shall provide the ability to relay orders for a diagnostic test to the correct destination for completion.,0,0,0,0,0,0,0,0.2636679451234855,1,0,0,0,0,0,0,0
+290,"The system shall provide the ability to reorder a prior prescription without re-entering previous data (e.g. administration schedule, quantity).",0,1,0,0,0,0,0,0.0937760679292347,0,0,0,0,0,0,0,0
+292,The system shall provide the ability to re-print and re-fax prescriptions.,0,0,0,0,0,0,0,0.3246727108305003,1,0,0,0,0,0,0,0
+294,The system shall provide the ability to respond to a query to share laboratory results,0,0,0,0,0,0,0,0.1660296409001355,1,0,0,0,0,0,0,0
+295,The system shall provide the ability to respond to a request for a refill sent from a pharmacy,0,0,0,0,0,0,0,0.0960463612397294,0,0,0,0,0,0,0,0
+297,"The system shall provide the ability to retain data until otherwise purged, deleted, archived or otherwise deliberately removed.",0,0,0,0,0,0,0,0.1967076050514047,1,0,1,0,0,0,0,0
+298,The system shall provide the ability to retrieve information that has been archived.,0,0,0,0,0,0,0,0.1541906453303462,1,0,0,0,0,0,0,0
+307,The system shall provide the ability to send a query from the EHR to a scheduling system to schedule an appointment,0,0,0,0,0,0,0,0.0643733014807303,0,0,0,0,0,0,0,0
+311,The system shall provide the ability to send a query to verify prescription drug insurance eligibility and apply response to formulary and benefit files to determine coverage,0,0,0,0,0,0,0,0.061652130784501,0,0,0,0,0,0,0,0
+313,The system shall provide the ability to send an electronic prescription to pharmacy,0,0,0,0,0,0,0,0.0704180979867831,0,0,0,0,0,0,0,0
+323,"The system shall provide the ability to specify report parameters (sort and filter criteria) based on patient demographic and clinical data (e.g., all male patients over 50 that are diabetic and have a HbA1c value of over 7.0 or that are on a certain medication).",0,0,0,0,0,0,0,0.1143262471205174,1,0,0,0,0,0,0,0
+331,The system shall provide the ability to submit prescriptions electronically.,0,0,0,0,0,0,0,0.1951552136212919,1,0,0,0,0,0,0,0
+336,The system shall provide the ability to update disease management guidelines and any associated reference material.,0,0,0,0,0,0,0,0.4992891430534344,1,0,0,0,0,0,0,0
+338,The system shall provide the ability to update the clinical content or rules utilized to generate clinical decision support reminders and alerts.,0,0,0,0,0,0,0,0.6801614916002163,1,0,0,0,0,0,0,0
+358,"The system shall provide the ability to create a CV specific family history panel/display.  This should include, but is not limited to the following: coronary disease, sudden death.",0,0,0,0,0,0,0,0.3014405940853712,1,0,1,0,0,0,0,1
+361,The system shall provide the ability to document and display vital sign measurements collected outside of the current patient encounter.,0,0,0,0,0,0,0,0.3300834324388321,1,0,0,0,0,0,0,0
+362,"The system shall provide the ability to document, in structured fields, target ranges for lab results customized to the patient for the following lab values: 1) INR 2) Total Cholesterol 3) LDL 4) HDL 5) Triglycerides 6) HbA1c",0,0,0,0,0,0,0,0.1016410250236768,1,0,0,0,0,0,0,0
+364,The system shall provide the ability to graphically display ejection fraction results from multiple studies/procedures in one view (simultaneously),0,0,0,0,0,0,0,0.3966538618693946,1,0,0,0,0,0,0,0
+365,The system shall provide the ability to import (and/or directly enter) the final report of studies/procedures from systems external to the EHR.,0,0,0,0,0,0,0,0.1529520233789747,1,0,0,0,0,0,0,0
+371,The system shall provide the ability to search for a particular study/procedure for a given patient based on date or name of study/procedure,0,0,0,0,0,0,0,0.1751358742919726,1,0,0,0,0,0,0,0
+382,"The system shall capture the breast milk aliquot identifying data, amount, route, expiration date and date/time of administration.",0,0,0,0,0,0,0,0.057237527283761,0,0,0,0,0,0,0,0
+394,The system shall track all vital signs over time including those outside the norm.,0,0,0,0,0,0,0,0.7877655326855922,1,0,0,0,0,0,0,0
+410,"The system shall allow an authorized administrator to enable or disable auditing for events or groups of related events to properly collect evidence of compliance with implementation-specific policies.  Note: In response to a HIPAA-mandated risk analysis and management, there will be a variety of implementation-specific organizational policies and operational limits.",0,0,0,0,1,0,0,0.409916046177868,1,0,0,1,0,1,0,0
+422,The system shall capture ED disposition.,0,0,0,0,0,0,0,0.4978374344520435,1,0,0,0,0,0,0,0
+423,The system shall capture names and addresses for patient?s personal representatives and serve as a locator indicator for the patient?s contacts.,0,0,0,0,0,0,0,0.0936574484661411,0,0,0,0,0,0,0,0
+425,The system shall capture the admitting inpatient practitioner name and specialty.,0,0,0,0,0,0,0,0.1656579792658561,1,0,0,0,0,0,0,0
+429,"The system shall check and report allergies, drug-drug interactions, and other potential adverse reactions, when new medications are ordered.",0,0,0,0,0,1,0,0.2014607028437644,1,0,0,0,0,0,1,0
+431,"The system shall compute drug doses, based on appropriate dosage ranges, using the patient?s body surface area and ideal body weight.",0,0,0,0,0,0,0,0.1195189586345522,1,0,0,0,0,0,0,0
+435,The system shall display reports of diagnostic studies (both wet-read and final) reported during the ED visit.,0,0,0,0,0,0,0,0.2831189995356379,1,0,0,0,0,0,0,0
+445,"The system shall include documentation that describes the patch (hot-fix) handling process the vendor will use for EHR, operating system and underlying tools (e.g. a specific web site for notification of new patches, an approved patch list, special instructions for installation, and post-installation test).",0,0,0,0,0,0,0,0.2625827276743378,1,0,0,0,0,0,0,0
+453,The system shall present the current medication lists associated with a patient.,0,0,0,0,0,0,0,0.1737983732304525,1,0,0,0,0,0,0,0
+455,The system shall preserve incomplete note version at user log-out events or at elapsed time intervals configurable by the system administrator,0,0,0,0,0,0,0,0.3482052622510934,1,0,0,0,0,1,0,0
+470,The system shall provide a means to order combination drugs or compounds (i.e. magic mouthwash).,0,0,0,0,0,0,0,0.2664579548370561,1,0,0,0,0,0,1,0
+474,The system shall provide an alert to the ordering and/or an on duty physician when laboratory results are available that were pending at the time of patient discharge.,0,0,0,0,0,0,0,0.2235057701158435,1,0,0,0,0,0,0,0
+485,The system shall provide the ability for the provider to override a drug dosage warning.,0,0,0,0,0,0,0,0.3612215753093439,1,0,0,0,0,0,1,0
+486,"The system shall provide the ability to access demographic information needed for clinician ordering, verification and medication administration.",0,0,0,0,0,0,0,0.1998034653559988,1,0,0,0,0,0,0,0
+489,"The system shall provide the ability to addend and/or correct notes that have been finalized, and shall retain all original documentation.  Nothing is deleted, and is all retained in audit trails and metadata.",0,0,0,0,1,0,0,0.4808455725037535,1,0,0,0,0,1,0,0
+490,The system shall provide the ability to automatically alert the provider to missing or invalid data required to compute a dose (e.g. dose type).,0,0,0,0,0,1,0,0.1352946825683597,1,0,0,0,0,0,0,0
+492,"The system shall provide the ability to capture and maintain, as discrete data, the reason for inactivating or removing an item from the allergy and adverse reaction list.",0,0,0,0,0,0,0,0.4494292276869835,1,0,0,0,0,0,0,0
+495,The system shall provide the ability to capture patient specific medication lists.,0,0,0,0,0,0,0,0.1879864601148706,1,0,0,0,0,0,0,0
+502,"The system shall provide the ability to display and manage (assign, remove and modify) the assignments of medical teams and/or individual team members to patients.",0,0,0,0,0,0,0,0.1803407190690808,1,0,0,0,0,0,0,0
+503,The system shall provide the ability to display and manage a log of providers including when and who cared for the patient in the emergency department.,0,0,0,0,0,0,0,0.2384101128849399,1,0,0,0,0,0,0,0
+511,The system shall provide the ability to document in the patient chart any actions taken related to test results received on a discharged patient.,0,0,0,0,0,0,0,0.2321238123487062,1,0,0,0,0,0,0,0
+516,"The system shall provide the ability to enter all current medications including over-the-counter and complementary medications such as vitamins, herbs and supplements.",0,0,0,0,0,0,0,0.2712791985274436,1,0,0,0,0,0,0,0
+519,"The system shall provide the ability to generate instructions pertinent to the patient's specific problem, diagnosis, or procedures performed.",0,0,0,0,0,0,0,0.5584976301015083,1,0,0,0,0,0,0,0
+531,The system shall provide the ability to indicate that a patient's gender is unknown without any time limitations.,0,0,0,0,0,0,1,0.5838600733649478,1,0,0,0,0,0,0,1
+532,The system shall provide the ability to maintain a discrete list of orderable medications.,0,0,0,0,0,0,0,0.2031729076055147,1,0,0,0,0,0,0,0
+542,The system shall provide the ability to organize and display team and individual member assignments.,0,0,0,0,0,0,0,0.2233978848728256,1,0,0,0,0,0,0,0
+548,The system shall provide the ability to record and display a patient?s temporary address and the start and end date/time for the temporary address.,0,0,0,0,0,0,0,0.070477844856186,0,0,0,0,0,0,0,0
+552,The system shall provide the ability to remove discrete patient identifiers from all reports containing data on multiple patients.,0,0,0,0,1,0,0,0.3560879408277193,1,0,0,0,0,0,0,0
+562,"The system shall record and display the identity of the user who addended or corrected a note, as well as the reason for the change (amendment).",0,0,0,0,1,0,0,0.3016688332192241,1,0,0,0,0,1,0,0
+564,"The system shall record within each audit record the following information when it is available: (1) date and time of the event (2) the component of the system (e.g. software component, hardware component) where the event occurred (3) type of event (including: data description and patient identifier when relevant) (4) subject identity (e.g. user identity) and (5) the outcome (success or failure) of the event.",0,0,0,0,1,0,0,0.1301360258233046,1,0,0,0,0,1,0,0
+565,The system shall relate medication allergies to medications to facilitate allergy checking decision support for medication orders.,0,0,0,0,0,0,0,0.3497625121511953,1,0,0,0,0,0,1,0
+576,"The system shall support protection of confidentiality of all Protected Health Information (PHI) delivered over the Internet or other known open networks via encryption using triple-DES (3DES) or the Advanced Encryption Standard (AES) and an open protocol such as TLS, SSL, IPSec, XML encryptions, or S/MIME or their successors.",0,0,0,0,1,0,0,0.1465446476297867,1,0,0,0,0,1,0,0
+577,"The system shall support protection of integrity of all Protected Health Information (PHI) delivered over the Internet or other known open networks via SHA1 hashing and an open protocol such as TLS, SSL, IPSec, XML digital signature, or S/MIME or their successors.",0,0,0,0,0,0,0,0.121566987660387,1,0,0,0,0,0,0,0
+582,The system shall track amendments for corrections made to the appropriate patient's document.,0,0,0,0,1,0,0,0.3728813723982442,1,0,0,0,0,1,0,0
+584,"The system upon detection of inactivity of an interactive session shall prevent further viewing and access to the system by that session by terminating the session, or by initiating a session lock that remains in effect until the user reestablishes access using appropriate identification and authentication procedures. The inactivity timeout shall be configurable.",0,0,0,0,0,0,0,0.5727771831232342,1,1,0,0,0,0,0,0
+587,"When passwords are used, the system shall allow an authenticated user to change their password consistent with password strength rules (SC 03.02).",0,0,0,0,0,0,0,0.3257344595777715,1,0,0,0,0,0,0,0
+588,"When passwords are used, the system shall not display passwords while being entered.",0,0,0,0,0,0,0,0.2298179508245515,1,0,0,0,0,0,0,0
+592,"When passwords are used, the system shall support password strength rules that allow for minimum number of characters, and inclusion of alpha-numeric complexity.",0,0,0,0,0,0,0,0.3835854526486088,1,0,0,0,0,0,0,0
+594,"When passwords are used, user accounts that have been reset by an administrator shall require the user to change the password at next successful logon.",0,0,0,0,0,0,0,0.161990317620821,1,0,0,0,0,0,0,0
+597,An HIE shall be able to correctly identify an entity that it provides services to.,0,0,0,0,0,0,0,0.1439465623771967,1,0,0,0,0,0,0,0
+599,"b. The HIE has a framework in which the participating organization assumes liability for failures to (a) protect personal health information, and (b) properly identify PHI that is transmitted through the HIE",0,0,0,0,1,0,0,0.1543817833489248,1,0,0,0,0,1,0,0
+601,"Every transaction that  requests or contains protected health information,  and  is imputed directly to a specific user shall contain an unambiguous ID of the user and any organization IDs that are necessary to ensure that the combination of the IDs identifies a unique user within an HIE",0,0,0,0,1,0,0,0.1476553941399825,1,0,0,0,0,1,0,0
+608,HIEs shall have a mechanism to identify records for public health reporting  (as specified in HITSP IS 02),0,0,0,0,0,0,0,0.061685509002885,0,0,0,0,0,0,0,0
+617,The HIE shall be able to forward responses to legally authorized health agency or other authorized recipient  (as specified in HITSP IS 02 and IS 06),0,0,0,0,0,0,0,0.0930274328182553,0,0,0,0,0,0,0,0
+619,The HIE shall be able to receive responses to queries for secondary use (as specified in HITSP IS 02 and IS 06),0,0,0,0,0,0,0,0.0615377828659145,0,0,0,0,0,0,0,0
+621,The HIE shall be able to re-identify a pseudo-anonymized record upon request from an authorized authority and with appropriate controls,0,0,0,0,1,0,0,0.0512565759399806,0,0,0,0,0,0,0,0
+628,The HIE shall conduct regular system audits,0,0,0,0,1,0,0,0.2855865022426559,1,0,0,0,0,1,0,0
+630,"The HIE shall have a mechanism to notify the source of the query that no match was found.     (See HITSP specifications IS 01, 02, and 03 for PIX and PDQ)",0,0,0,0,0,0,0,0.0589815840861355,0,0,0,0,0,0,0,0
+644,The HIE SHALL have the ability to perform the roles of Patient Demographics Supplier as documented in HITSP Transaction 23 Patient Demographics Query.,0,0,0,0,0,0,0,0.0673387800488345,0,0,0,0,0,0,0,0
+648,The HIE SHALL have the ability to perform the roles of Sender and Receiver of HL7 CDAr2 encounter documents as documented in the HITSP Component 48 Encounter Document.,0,0,0,0,0,0,0,0.0617791794102167,0,0,0,0,0,0,0,0
+655,"The HIE SHALL have the ability to Respond to a request for a refill sent from a pharmacy using NCPDP Script 8.1 (REFREQ, REFRES)",0,0,0,0,0,0,0,0.0547459174097558,0,0,0,0,0,0,0,0
+660,"The HIE SHALL have the ability to send and receive the HL7/ASTM CCD healthcare summary document, as updated by HITSP in 2007.",0,0,0,0,0,0,0,0.0630808260517837,0,0,0,0,0,0,0,0
+663,The HIE shall have the capability to transmit clinical information in standard formats to consumer designated locations for their personal health information.  (In accordance with HITSP IS03 and IS05),0,0,0,0,0,0,0,0.1658982117972906,1,0,0,0,0,0,0,0
+667,The HIE shall implement measures to prevent rogue network access,0,0,0,0,0,0,0,0.1979011508220909,1,0,0,0,0,0,0,0
+668,The HIE shall implement tools to monitor its websites for failures or outages,0,0,0,0,0,0,0,0.1729663522335715,1,0,0,0,0,0,0,0
+672,The HIE shall perform bi-directional translation between NCPDP eprescribing messages and HL7 ePrescribing messages as allowed in Medicare Part D for delivery systems to communicate with retail pharmacies.,0,0,0,0,0,0,0,0.1494995220915276,1,0,0,0,0,0,0,0
+683,The system shall not allow access to data or functions that exceed the HIE specified access for the user type or role,0,0,0,0,0,0,0,0.0950762782890203,0,0,0,0,0,0,0,0
+691,"At discharge and each change in level of care, the system shall provide the ability to designate which current medications are being continued / discontinued.",0,0,0,0,0,0,0,0.3534543179146621,1,0,0,0,0,0,0,0
+692,"At discharge, the system shall provide the ability to communicate current weight (including date and time of measurement) to the next provider of care.",0,0,0,0,0,0,0,0.3445383713377262,1,0,0,0,0,0,0,0
+696,"For each order type, the system shall provide the ability to capture and display the identity of the user, the date and the time when the order is signed, co-signed, renewed, modified or discontinued.",0,0,0,0,1,0,0,0.0480766231081874,0,0,0,0,0,0,0,0
+703,System shall allow for the discrimination between 'true' allergies and sensitivities or intolerances,0,0,0,0,0,0,0,0.7374136697082544,1,0,0,0,0,0,1,0
+705,System shall facilitate the inactivation of an allergy from patient's allergy list as part of the override function during decision-support alert.,0,0,0,0,0,0,0,0.7999991346876069,1,0,0,0,0,0,1,0
+706,"System shall notify user, at time of administration,  if parameters for administration are not met",0,0,0,0,0,1,0,0.4637518156222598,1,0,0,0,0,0,0,0
+715,The system must accommodate orders for compounded drugs or drug mixtures that may contain more than one NDC number for the ingredients.,0,0,0,0,0,0,0,0.0638928668859942,0,0,0,0,0,0,0,0
+718,The system must accommodate Taper orders?orders in which the dose is decreased by a particular amount with each dosing interval,0,0,0,0,0,0,0,0.0940021957281337,0,0,0,0,0,0,0,0
+719,The system must accommodate Titrating orders?orders in which the dose is either progressively increased or decreased in response to the patient?s status,0,0,0,0,0,0,0,0.0880133935787618,0,0,0,0,0,0,0,0
+722,The system shall accommodate Automatic stop orders?a date or time to discontinue a medication,0,0,0,0,0,0,0,0.163027950618171,1,0,0,0,0,0,0,0
+724,The system shall allow an authorized administrator to set the inclusion or exclusion of audited events based on organizational policy and operating requirements/limits.,0,0,0,0,1,0,0,0.2648357535155127,1,0,0,0,0,1,0,0
+732,The system shall allow the medication list to be displayed using filtered views.,0,1,0,0,0,0,0,0.1619696811314948,1,0,0,0,0,0,0,0
+733,The system shall allow the medication list to be sorted by the user.,0,1,0,0,0,0,0,0.1125685564878052,1,0,0,0,0,0,0,0
+734,The system shall allow the provider to redirect the notification concerning orders requiring signature to another provider,0,0,0,0,0,0,0,0.0631816614484946,0,0,0,0,0,0,0,0
+739,The system shall be able to identify all patients on a specific medication.,0,0,0,0,0,0,0,0.2246288673955019,1,0,0,0,0,0,0,0
+744,The system shall demonstrate synchronization among primary certified system and associated systems (partner vendors) in the following categories: -Interaction with entity directories -Linkage of received data with existing entity records -Location of each health record and -Communication of changes between key systems.,0,0,0,0,0,0,0,0.1025075202863692,1,0,0,0,0,1,0,0
+746,"The system shall have the ability to accept information on patient home medications from an external, electronic source.",0,0,0,0,0,0,0,0.1431113004482014,1,0,0,0,0,0,0,0
+749,The system shall have the ability to allow the hospital to configure orders that require co-signature.,0,0,0,0,0,0,0,0.1813020275920207,1,0,0,0,0,0,0,0
+771,The system shall prohibit the entry of a single order to resume all previously held orders.,0,0,0,0,0,0,0,0.1153166964517107,1,0,0,0,0,0,0,0
+788,The system shall provide guidance during ordering for medications requiring age and body surface area dosing.,0,0,0,0,0,0,0,0.3520614634734993,1,0,0,0,0,0,0,0
+796,The system shall provide the ability for a user to explicitly document that the allergy list was reviewed.  The user ID and date/time stamp shall be recorded when the allergies reviewed option is selected.,0,0,0,0,1,0,0,0.3687386250896624,1,0,0,0,0,1,0,0
+797,The system shall provide the ability for an institution to configure allergy documentation to allow the entry of free text allergies.,0,0,0,0,0,0,0,0.5048435076618822,1,0,0,0,0,0,0,0
+799,The system shall provide the ability for an institution to configure problem list documentation to allow the entry of free text problems and to display an alert of the implications of entering the free text (e.g. free text won't trigger decision support),0,0,0,1,0,0,0,0.5543857444376548,1,0,0,0,0,0,0,0
+800,"The system shall provide the ability for clinicians to write all patient care orders electronically, including, but not limited to nursing care, medications / immunizations, diagnostic testing, nutrition and food service, consultation, and blood products.",0,0,0,0,0,0,0,0.1354356553510583,1,0,0,0,0,0,0,0
+801,The system shall provide the ability for cosigned orders to retain and display the identities of all providers who co-sign the order.,0,0,0,0,1,0,0,0.0782394186409533,0,0,0,0,0,0,0,0
+806,The system shall provide the ability for organizations to map problems to a defined nomenclature.,0,0,0,0,0,0,0,0.5115007124814445,1,0,0,0,0,0,0,0
+810,The system shall provide the ability for the clinician to see at the time of medication administration that an alert was triggered,0,0,0,0,0,0,0,0.6854135378629979,1,0,0,0,0,0,1,0
+815,The system shall provide the ability for the hospital to provide links to reference information / knowledge resources for any medication on the eMAR.,0,0,0,0,0,0,0,0.3226091920329025,1,0,0,0,0,0,0,0
+829,The system shall provide the ability to access potential side effects of medications from the eMAR.,0,0,0,0,0,0,0,0.3957295789087521,1,0,0,0,0,0,0,0
+835,The system shall provide the ability to allow the clinician to order medication doses in mg/kg and mL/kg.,0,0,0,0,0,0,0,0.0680958125816753,0,0,0,0,0,0,0,0
+836,"The system shall provide the ability to allow the clinician to order medication doses in mg/kg/min,?microgram/kg, and microgram/kg/min.",0,0,0,0,0,0,0,0.0561339905686187,0,0,0,0,0,0,0,0
+839,The system shall provide the ability to allow the provider to redirect individual alerts to another provider,0,0,0,0,0,0,0,0.2716327898849481,1,0,0,0,0,0,0,0
+840,The system shall provide the ability to allow users to search for order sets by name.,0,0,0,0,0,0,0,0.0959738404635135,0,0,0,0,0,0,0,0
+850,"The system shall provide the ability to capture and label the source, date and time of clinical data provided on behalf of the patient.",0,0,0,0,1,0,0,0.1228971095194819,1,0,0,0,0,0,0,0
+853,"The system shall provide the ability to capture and maintain, as discrete data elements, the identity of all providers associated with a specific patient encounter.",0,0,0,0,0,0,0,0.3167549516106419,1,0,0,0,0,0,0,0
+862,"The system shall provide the ability to capture medication administration details as discrete data, including: (1) the medication name, strength and dose (2) date and time of administration (3) route and site (4) user name and credentials.",0,0,0,0,0,0,0,0.0718638244095481,0,0,0,0,0,0,0,0
+873,The system shall provide the ability to change /add allergies directly from the allergy list and during medication ordering.,0,0,0,0,0,0,0,0.2400453213834203,1,0,0,0,0,0,0,0
+883,The system shall provide the ability to check immunization orders against documented patient allergies (medication and non-medication) and inform the user during prescribing / ordering.,0,0,0,0,0,1,0,0.1625837282128552,1,0,0,0,0,0,0,0
+885,The system shall provide the ability to communicate the active medication list to appropriate providers (to the next provider of care).,0,0,0,0,0,0,0,0.1991768527427156,1,0,0,0,0,0,0,0
+894,The system shall provide the ability to detect a daily dose that exceeds the recommended range for patient age and inform the user during ordering.,0,0,0,0,0,1,0,0.2199492259149529,1,0,0,0,0,0,1,0
+901,"The system shall provide the ability to display CCD documents, using a subset of the HITSP C32 specification for the Medication and Immunization History module and file them as intact documents in the EHR",0,0,0,0,0,0,0,0.1084165442112033,1,0,0,0,0,0,0,0
+905,"The system shall provide the ability to display continuous infusions in a distinguishable manner from other medications that is complete, and visible in one place on the eMAR.",0,0,0,0,0,0,0,0.2520054605355765,1,0,0,0,0,0,0,0
+908,The system shall provide the ability to display from the eMAR where the clinician can locate the medication on the unit.,0,0,0,0,0,0,0,0.2171215807247078,1,0,0,0,0,0,0,0
+912,The system shall provide the ability to display orders placed through an order set either individually or as a group.,0,0,0,0,0,0,0,0.0660448750525897,0,0,0,0,0,0,0,0
+914,The system shall provide the ability to display patient specific dosing recommendations based on age and weight.,0,0,0,0,0,0,0,0.28864899071363,1,0,0,0,0,0,0,0
+929,"The system shall provide the ability to document a telephone order, including the clinician taking the telephone order and the ordering physician in the patient record.",0,0,0,0,1,0,0,0.0594628217522147,0,0,0,0,0,0,0,0
+933,The system shall provide the ability to document clinical assessment pertinent to immunization administration.,0,0,0,0,0,0,0,0.3169202535275323,1,0,0,0,0,0,0,0
+934,The system shall provide the ability to document clinical assessment pertinent to medication administration.,0,0,0,0,0,0,0,0.4155562001773975,1,0,0,0,0,0,0,0
+935,The system shall provide the ability to document complex medication orders that include dosing based on either physical status or laboratory values.,0,0,0,0,0,0,0,0.1180759765307211,1,0,0,0,0,0,0,0
+941,The system shall provide the ability to enter a structured response when overriding a drug-drug or drug-allergy warning.,0,0,0,0,0,0,0,0.5861033220745905,1,0,0,0,0,0,1,0
+943,The system shall provide the ability to enter conditional orders that can be activated when certain criteria and conditions are met. .,0,0,0,0,0,0,0,0.238678171595025,1,0,0,0,0,0,0,0
+949,The system shall provide the ability to explicitly indicate in a discrete field that a patient has no known drug allergies or adverse reactions.,0,0,0,0,0,0,0,0.295350678721477,1,0,0,0,0,0,0,0
+951,The system shall provide the ability to flag patient records entered in error.,0,0,0,0,0,0,0,0.1509643273861681,1,0,0,0,0,1,0,0
+961,"The system shall provide the ability to identify the full content of a modified note, both the original content and the content resulting after any changes, corrections, clarifications, addenda, etc. to a finalized note, and retain amendments and corrections made to the patient's document for edit trail.",0,0,0,0,1,0,0,0.3014568481921453,1,0,0,0,0,1,0,0
+964,"The system shall provide the ability to include in an order set order types including but not limited to medications, laboratory tests, imaging studies, procedures and referrals.",0,0,0,0,0,0,0,0.1324609949063393,1,0,0,0,0,0,0,0
+965,"The system shall provide the ability to include patient identifying information as well as time and date report printed, on each page of individual patient-specific reports generated.",0,0,0,0,0,0,0,0.2391683038345317,1,0,0,0,0,1,0,0
+967,The system shall provide the ability to incorporate multiple choices of medications or other types of orders within an order set for clinician selection.,0,0,0,0,0,0,0,0.1901702816221993,1,0,0,0,0,0,0,0
+972,The system shall provide the ability to indicate medication orders with medication screening alerts during medication administration.,0,0,0,0,0,0,0,0.4253712579656264,1,0,0,0,0,0,1,0
+974,The system shall provide the ability to inform the clinician about potential drug-food interactions.,0,0,0,0,0,1,0,0.3622374651729264,1,0,0,0,0,0,1,0
+988,The system shall provide the ability to permit an ordering clinician to forward all (current and future) expiring order notifications to another clinician.,0,0,0,0,0,0,0,0.2955876227882461,1,0,0,0,0,0,0,0
+994,The system shall provide the ability to prevent the completion of medication orders with specific screening rules.,0,0,0,0,0,0,0,0.3333138821180382,1,0,0,0,0,0,1,0
+995,The system shall provide the ability to print a current medication list.,0,0,0,0,0,0,0,0.2274852436593901,1,0,0,0,0,0,0,0
+996,The system shall provide the ability to print a problem/diagnosis list.,0,0,0,0,0,0,0,0.4060531135703828,1,0,0,0,0,0,0,0
+1000,The system shall provide the ability to provide access and view capabilities for relevant lab results for medication ordering or administration,0,0,0,0,0,0,0,0.1867249306489086,1,0,0,0,0,0,0,0
+1004,"The system shall provide the ability to receive Patient Demographics and Administrative Information from inpatient IT systems (e.g., name, age, DOB, gender)",0,0,0,0,0,0,0,0.2733093611264868,1,0,0,0,0,0,0,0
+1009,The system shall provide the ability to record that the allergies are Unknown or Unable to Assess Allergies.,0,0,0,0,0,0,0,0.3380207877407105,1,0,0,0,0,0,0,0
+1011,The system shall provide the ability to record the exact or approximate date/time of allergic reactions occurrence.,0,0,0,0,0,0,0,0.1982549874831542,1,0,0,0,0,0,0,0
+1023,"The system shall provide the ability to select order details including strength, route, frequency and comments.",0,0,0,0,0,0,0,0.211848368855856,1,0,1,0,0,0,0,0
+1025,The system shall provide the ability to send a query for medication history to PBM  (Pharmacy Benefit Manager) or pharmacy to capture and display medication list from EHR,0,0,0,0,0,0,0,0.0277626917453728,0,0,0,0,0,0,0,0
+1042,The system shall provide the ability to specify the current and previous Responsible Physicians.,0,0,0,0,0,0,0,0.3952435399117104,1,0,0,0,0,0,0,0
+1043,The system shall provide the ability to specify the procedures a provider is credentialed to perform.,0,0,0,0,0,0,0,0.1120677569333194,1,0,0,0,0,0,0,0
+1044,The system shall provide the ability to specify the type of allergic or adverse reaction in a discrete data field.,0,0,0,0,0,0,0,0.2601397407146691,1,0,0,0,0,0,0,0
+1046,The system shall provide the ability to support IHE ITI Framework:  Document Source  - Provide and Register Document Set,0,0,0,0,0,0,0,0.1424288797831041,1,0,0,0,0,0,0,0
+1047,"The system shall provide the ability to support IHE ITI Framework: Document Consumer - Query Registry Transaction, Retrieve Document Transaction",0,0,0,0,0,0,0,0.0985414263976746,0,0,0,0,0,0,0,0
+1048,"The system shall provide the ability to support optional transactions for the Document Source Actor from the IHE ITI (Integrating the Healthcare Enterprise, IT Infrastructure) Framework",0,0,0,0,0,0,0,0.2344048890262126,1,0,0,0,0,0,0,0
+1052,"The system shall provide the ability to transmit to Pharmacy the order override justification with the order and clinician, date, and time.",0,0,0,0,0,0,0,0.1839673710885625,1,0,0,0,0,0,0,0
+1055,The system shall provide the ability to update available reference information or links to information such as clinical guidelines and protocols or administrative policies and practices available at the point of task completion or charting.,0,0,0,0,0,0,0,0.5516153511981949,1,0,0,0,0,0,0,0
+1058,"The system shall provide the ability to update the medication list with changes from pharmacist verification including pharmacist, date, and time.",0,0,0,0,0,0,0,0.071427730235018,0,0,0,0,0,0,0,0
+1059,"The system shall provide the ability to update the medication list with new medication orders, start date and time, end date and time or duration and pharmacy verification status.",0,0,0,0,0,0,0,0.0449504235071748,0,0,0,0,0,0,0,0
+1074,"The system shall provide the ability to view the name of the ordering clinician, medication order (name, dose, route, and frequency), a start date and time, and an end date and time or duration for entries on the medication list.",0,0,0,0,0,0,0,0.0616344274630875,0,0,0,0,0,0,0,0
+1075,The system shall provide the ability to view the rationale for a drug interaction alert.,0,0,0,1,0,0,0,0.8716586179944803,1,0,0,0,1,0,1,0
+1085,"The system shall record date and time, and display the identity of the user who addended or corrected a note, as well as the reason for the change (amendment).",0,0,0,0,1,0,0,0.2395191353857351,1,0,0,0,0,1,0,0
+1087,The system shall require retention of the original and amended note after signature event (including automatic closing of record).,0,0,0,0,1,0,0,0.153196778009764,1,0,0,0,0,1,0,0
+1094,The system should be capable of designating explicit routes for medications and prohibit selection of other routes during the ordering process.,0,0,0,0,0,0,0,0.1164793582515477,1,0,0,0,0,0,1,0
+1098,The system should provide a way to merge allergies that have been entered in a duplicate patient chart.,0,0,0,0,0,0,0,0.1746274379688955,1,0,0,0,0,0,0,0
+1100,The system should provide a way to merge problems that have been entered in a duplicate patient chart.,0,0,0,0,0,0,0,0.1419431859347485,1,0,0,0,0,0,0,0
+1102,"The system's audit log should remain operational whenever the system is operational for any user functions when in operation except for unavoidable technical circumstances (e.g. software problems, technical failure, full storage capacity, etc.) Deletions or alteration of the contents of the audit log will not be allowed by users.  System must support a user-friendly output version of the audit log for transmission, printing, or export, which shows all details of events.",0,1,0,0,1,0,0,0.2031964538990837,1,0,0,0,0,1,0,0
+1676,The system shall improve efficiency of entering orders.,0,1,0,0,0,0,0,0.2814922556898146,1,0,0,0,0,0,0,0
+1682,The system shall allow order checking.,0,0,0,0,0,0,0,0.1519781355920567,1,0,0,0,0,0,0,0
+1683,"The system shall provide background checks on duplicate orders, drug-drug interactions, and many other criteria that a user can choose.",0,1,0,0,0,1,0,0.2220366504520097,1,0,0,0,0,0,0,0
+1696,"The system shall include clinical reminders to provide relevant information to providers, at the point of care, for improving patient care.",0,0,0,0,0,0,0,0.6115135472224043,1,0,0,0,0,0,0,0
+1710,"The system shall have the capability to capture and store risk, social, and medical factors for each new patient.",0,0,0,0,0,0,0,0.611849943353577,1,0,0,0,0,0,0,0
+1712,The system shall support the requirements for codified data specified by the DOQ-IT quality improvement measures.,0,0,0,0,0,0,0,0.2996931364257598,1,0,0,0,0,0,0,0
+1718,The system shall require handwritten signatures for outpatient medication orders of schedule 2 and schedule 2n controlled substances due to DEA policy.,0,0,0,0,0,0,0,0.1403979646048707,1,0,0,0,0,0,0,0
+1726,"The system shall provide a method for identifying who is AUTHORIZED to do something (for example, sign and order).",0,0,0,0,0,0,0,0.2666983132643905,1,0,0,0,0,0,0,0
+1732,The system shall impose no limitation on the depth or specificity of the User Class hierarchy which a site may choose to develop.,0,0,0,0,0,0,0,0.3696530004801359,1,0,0,0,0,0,0,0
+1738,The document-handling system (TIU) shall have boilerplate and cut and paste capabilities.,0,1,0,0,0,0,0,0.3141945263336763,1,0,0,0,0,0,0,0
+1743,The system shall ask the user if the user wants to continue using the system before timing out.,0,1,0,0,0,0,0,0.2345844859601432,1,0,0,0,0,0,0,0
+1746,"The system shall audit sensitive records, enabling a site to follow up on a record accessed by a remote location.",0,0,0,0,1,0,0,0.1625711568985609,1,0,0,0,0,1,0,0
+1753,"The system shall require times to be entered as a 24-hour time, not with a 12-hour clock and an a.m. and p.m.",0,0,0,0,0,0,0,0.1155630863882996,1,0,0,0,0,0,0,0
+1758,"The system shall allow the user to group the patient list according to provider, team, specialty, clinic, or ward.",0,1,0,0,0,0,0,0.1342599382907221,1,0,0,0,0,0,0,0
+1759,"The system shall use a set of characters that include uppercase and lowercase Latin alphabetic characters (A-Z, a-z), numbers (0-9), and other special characters.",0,0,0,0,0,0,0,0.1069944361247538,1,0,0,0,0,0,0,1
+1766,The system shall use patient lists allow a person to quickly locate patients without going through all the patients in the list.,0,1,0,0,0,0,0,0.1934021183947001,1,0,0,0,0,0,0,0
+1779,"The system shall sort notifications based on column heading: Alert Date/Time (date/time the alert was triggered, newest to oldest or oldest to newest)",0,1,0,0,0,0,0,0.3550512432192731,1,0,1,0,0,0,0,0
+1785,The system shall indicate problems with inactive codes have the ?#? symbol in the status column.,0,0,0,0,0,0,0,0.1870668327785565,1,0,1,0,0,0,0,0
+1787,"The system shall allow the CAC, or whoever is responsible for granting access to the CPRS GUI at each site, to assign the appropriate access each time a new user is added to the system, or if restricted access is needed for existing users.",0,0,0,0,0,0,0,0.1251190910006337,1,0,0,0,0,0,0,0
+1789,The system shall require an OEER List to be defined to contain the selected patients in order to grant restricted access to the CPRS GUI.,0,0,0,0,0,0,0,0.1158312288589179,1,0,0,0,0,0,0,0

@@ -1,0 +1,3 @@
+profile,dataset,n,model,gate_threshold,tag_threshold,gate_probability_matches,gate_decision_matches,tag_matches,subtag_probability_matches,macro_precision,macro_recall,macro_f1
+enhanced,cchit,235,health_requirements_model.pkl,0.1,0.25,235,235,235,235,0.565625,0.416958041958042,0.4641235632183908
+enhanced,synthetic,35,health_requirements_model.pkl,0.1,0.25,35,35,35,35,0.9166666666666666,0.9583333333333334,0.9361111111111112
